@@ -1598,12 +1598,12 @@ response = requests.<span class="fn">get</span>(
         .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
         .replace(/("(\\u[a-zA-Z0-9]{4}|\\[^u]|[^\\"])*"(\s*:)?|\b(true|false|null)\b|-?\d+(?:\.\d*)?(?:[eE][+\-]?\d+)?)/g, match => {
           if (/^"/.test(match)) {
-            if (/:$/.test(match)) return `<span style="color:#93c5fd">${match}</span>`;
-            return `<span style="color:#a5d6ff">${match}</span>`;
+            if (/:$/.test(match)) return `<span style="color:#1e40af;font-weight:500">${match}</span>`;
+            return `<span style="color:#047857">${match}</span>`;
           }
-          if (/true|false/.test(match)) return `<span style="color:#fb7185">${match}</span>`;
-          if (/null/.test(match))        return `<span style="color:#64748b">${match}</span>`;
-          return `<span style="color:#f4c430">${match}</span>`;
+          if (/true|false/.test(match)) return `<span style="color:#7c3aed;font-weight:600">${match}</span>`;
+          if (/null/.test(match))        return `<span style="color:#64748b;font-style:italic">${match}</span>`;
+          return `<span style="color:#c2410c;font-weight:500">${match}</span>`;
         });
     }
 
