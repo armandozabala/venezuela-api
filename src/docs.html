@@ -932,6 +932,98 @@
       padding: 3px 8px;
       border-radius: 999px;
     }
+    .demo-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin: 14px 0 12px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 10px;
+    }
+    .demo-tab-btn {
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 5px 10px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--bg-card);
+      color: var(--muted);
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .demo-tab-btn:hover { color: var(--text); border-color: var(--accent, #facc15); }
+    .demo-tab-btn.active {
+      background: rgba(250, 204, 21, 0.14);
+      color: #facc15;
+      border-color: rgba(250, 204, 21, 0.5);
+    }
+    .demo-tab-panel { display: none; }
+    .demo-tab-panel.active { display: block; }
+    .demo-gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+      gap: 10px;
+      margin-top: 8px;
+    }
+    .demo-photo-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+    .demo-photo-card img {
+      width: 100%;
+      height: 110px;
+      object-fit: cover;
+      display: block;
+    }
+    .demo-photo-cap {
+      padding: 6px 8px;
+      font-size: 0.7rem;
+      color: var(--muted);
+      line-height: 1.3;
+    }
+    .demo-item-list {
+      display: grid;
+      gap: 8px;
+      margin-top: 8px;
+    }
+    .demo-item-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 12px;
+    }
+    .demo-item-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 4px;
+    }
+    .demo-item-title { font-size: 0.84rem; font-weight: 600; color: var(--text); }
+    .demo-item-badge {
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      padding: 2px 7px;
+      border-radius: 999px;
+      background: rgba(56, 189, 248, 0.12);
+      color: #38bdf8;
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      white-space: nowrap;
+    }
+    .demo-item-desc { font-size: 0.76rem; color: var(--muted); line-height: 1.45; }
+    .demo-info-box {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 8px 10px;
+      margin-top: 8px;
+      font-size: 0.76rem;
+      color: var(--muted);
+      line-height: 1.45;
+    }
+    .demo-info-box strong { color: var(--text); }
 
     /* ── FOOTER ── */
     footer {
@@ -1643,6 +1735,14 @@ response = requests.<span class="fn">get</span>(
       `).join('');
     }
 
+    function switchDemoTab(tabId, btn) {
+      document.querySelectorAll('.demo-tab-btn').forEach(b => b.classList.remove('active'));
+      document.querySelectorAll('.demo-tab-panel').forEach(p => p.classList.remove('active'));
+      btn.classList.add('active');
+      const panel = document.getElementById('demo-panel-' + tabId);
+      if (panel) panel.classList.add('active');
+    }
+
     async function loadDemoState(id) {
       demoSelectedId = id;
       renderDemoList(document.getElementById('demo-search').value);
@@ -1655,27 +1755,122 @@ response = requests.<span class="fn">get</span>(
         const pop = s.population ? Number(s.population).toLocaleString('es-VE') : 'N/D';
         const surf = s.surface ? `${Number(s.surface).toLocaleString('es-VE')} km²` : 'N/D';
         const munCount = Array.isArray(s.municipalities) ? s.municipalities.length : 0;
-        const cities = Array.isArray(s.cities) ? s.cities.slice(0, 8) : [];
+        const cities = Array.isArray(s.cities) ? s.cities.slice(0, 10) : [];
+        const images = Array.isArray(s.images) ? s.images : [];
+        const attractions = Array.isArray(s.tourist_attractions) ? s.tourist_attractions : [];
+        const dishes = Array.isArray(s.typical_dishes) ? s.typical_dishes : [];
+        const traditions = Array.isArray(s.traditions) ? s.traditions : [];
+        const airports = Array.isArray(s.airports) ? s.airports : [];
+        const presidents = Array.isArray(s.presidents) ? s.presidents : [];
+        const heroImg = (images[0] && images[0].url) || s.cover_image_url || '';
 
         pane.innerHTML = `
           <div class="demo-detail-hero">
-            <img class="demo-detail-flag" src="${s.cover_image_url || ''}" alt="${s.name}" onerror="this.style.display='none'" />
+            <img class="demo-detail-flag" src="${heroImg}" alt="${s.name}" onerror="this.style.display='none'" />
             <div>
-              <div class="demo-detail-title">${s.name}</div>
+              <div class="demo-detail-title">${s.name} ${s.iso_code ? `<span class="demo-item-badge">${s.iso_code}</span>` : ''}</div>
               <div class="demo-detail-sub">Capital: ${s.capital || '—'} · ${s.region || 'Venezuela'}</div>
             </div>
           </div>
-          ${s.description ? `<p class="demo-detail-desc">${s.description}</p>` : ''}
-          <div class="demo-metrics">
-            <div class="demo-metric"><div class="demo-metric-k">Población</div><div class="demo-metric-v">${pop}</div></div>
-            <div class="demo-metric"><div class="demo-metric-k">Superficie</div><div class="demo-metric-v">${surf}</div></div>
-            <div class="demo-metric"><div class="demo-metric-k">Prefijo Tel.</div><div class="demo-metric-v">${s.phone_prefix || 'N/D'}</div></div>
-            <div class="demo-metric"><div class="demo-metric-k">Municipios</div><div class="demo-metric-v">${munCount}</div></div>
+
+          <div class="demo-tabs">
+            <button class="demo-tab-btn active" onclick="switchDemoTab('resumen', this)">📍 Resumen</button>
+            <button class="demo-tab-btn" onclick="switchDemoTab('fotos', this)">📸 Fotos (${images.length})</button>
+            <button class="demo-tab-btn" onclick="switchDemoTab('turismo', this)">🏞️ Turismo (${attractions.length})</button>
+            <button class="demo-tab-btn" onclick="switchDemoTab('cultura', this)">🍽️ Cultura (${dishes.length + traditions.length})</button>
+            <button class="demo-tab-btn" onclick="switchDemoTab('extras', this)">✈️ Aeropuertos e Historia (${airports.length + presidents.length})</button>
           </div>
-          <div class="ep-panel-title">Ciudades principales (${s.cities ? s.cities.length : 0})</div>
-          <div class="demo-chips">
-            ${cities.map(c => `<span class="demo-chip">${c.name}</span>`).join('') || '<span class="meta-dim">Sin ciudades</span>'}
-            ${s.cities && s.cities.length > 8 ? `<span class="demo-chip">+${s.cities.length - 8} más</span>` : ''}
+
+          <div class="demo-tab-panel active" id="demo-panel-resumen">
+            ${s.description ? `<p class="demo-detail-desc">${s.description}</p>` : ''}
+            <div class="demo-metrics">
+              <div class="demo-metric"><div class="demo-metric-k">Población</div><div class="demo-metric-v">${pop}</div></div>
+              <div class="demo-metric"><div class="demo-metric-k">Superficie</div><div class="demo-metric-v">${surf}</div></div>
+              <div class="demo-metric"><div class="demo-metric-k">Prefijo Tel.</div><div class="demo-metric-v">${s.phone_prefix || 'N/D'}</div></div>
+              <div class="demo-metric"><div class="demo-metric-k">Municipios</div><div class="demo-metric-v">${munCount}</div></div>
+            </div>
+            ${s.climate ? `<div class="demo-info-box"><strong>🌦️ Clima:</strong> ${s.climate}</div>` : ''}
+            ${s.economy ? `<div class="demo-info-box"><strong>💼 Economía:</strong> ${s.economy}</div>` : ''}
+            <div class="ep-panel-title" style="margin-top:12px">Ciudades principales (${s.cities ? s.cities.length : 0})</div>
+            <div class="demo-chips">
+              ${cities.map(c => `<span class="demo-chip">${c.name}</span>`).join('') || '<span class="meta-dim">Sin ciudades</span>'}
+              ${s.cities && s.cities.length > 10 ? `<span class="demo-chip">+${s.cities.length - 10} más</span>` : ''}
+            </div>
+          </div>
+
+          <div class="demo-tab-panel" id="demo-panel-fotos">
+            <div class="demo-gallery">
+              ${images.map(img => `
+                <div class="demo-photo-card">
+                  <img src="${img.url}" alt="${img.description || s.name}" loading="lazy" onerror="this.parentElement.style.display='none'" />
+                  <div class="demo-photo-cap">${img.description || s.name}</div>
+                </div>
+              `).join('') || '<div class="placeholder-msg">Sin fotos registradas para este estado.</div>'}
+            </div>
+          </div>
+
+          <div class="demo-tab-panel" id="demo-panel-turismo">
+            <div class="demo-item-list">
+              ${attractions.map(a => `
+                <div class="demo-item-card">
+                  <div class="demo-item-head">
+                    <span class="demo-item-title">${a.name}</span>
+                    ${a.category ? `<span class="demo-item-badge">${a.category}</span>` : ''}
+                  </div>
+                  <div class="demo-item-desc">${a.description || ''}</div>
+                </div>
+              `).join('') || '<div class="placeholder-msg">Sin atractivos turísticos registrados.</div>'}
+            </div>
+          </div>
+
+          <div class="demo-tab-panel" id="demo-panel-cultura">
+            <div class="ep-panel-title">Platos Típicos (${dishes.length})</div>
+            <div class="demo-item-list">
+              ${dishes.map(d => `
+                <div class="demo-item-card">
+                  <div class="demo-item-head"><span class="demo-item-title">🍽️ ${d.name}</span></div>
+                  <div class="demo-item-desc">${d.description || ''}</div>
+                </div>
+              `).join('') || '<div class="meta-dim">Sin platos típicos registrados.</div>'}
+            </div>
+            <div class="ep-panel-title" style="margin-top:14px">Tradiciones (${traditions.length})</div>
+            <div class="demo-item-list">
+              ${traditions.map(t => `
+                <div class="demo-item-card">
+                  <div class="demo-item-head">
+                    <span class="demo-item-title">🎭 ${t.name}</span>
+                    ${t.date_or_season ? `<span class="demo-item-badge">${t.date_or_season}</span>` : ''}
+                  </div>
+                  <div class="demo-item-desc">${t.description || ''}</div>
+                </div>
+              `).join('') || '<div class="meta-dim">Sin tradiciones registradas.</div>'}
+            </div>
+          </div>
+
+          <div class="demo-tab-panel" id="demo-panel-extras">
+            <div class="ep-panel-title">Aeropuertos (${airports.length})</div>
+            <div class="demo-item-list">
+              ${airports.map(a => `
+                <div class="demo-item-card">
+                  <div class="demo-item-head">
+                    <span class="demo-item-title">✈️ ${a.name}</span>
+                    ${a.iata_code ? `<span class="demo-item-badge">${a.iata_code} · ${a.type || 'Nacional'}</span>` : ''}
+                  </div>
+                </div>
+              `).join('') || '<div class="meta-dim">Sin aeropuertos registrados en este estado.</div>'}
+            </div>
+            <div class="ep-panel-title" style="margin-top:14px">Presidentes nacidos aquí (${presidents.length})</div>
+            <div class="demo-item-list">
+              ${presidents.map(p => `
+                <div class="demo-item-card">
+                  <div class="demo-item-head">
+                    <span class="demo-item-title">🏛️ ${p.name} ${p.last_name || ''}</span>
+                    ${p.period ? `<span class="demo-item-badge">${p.period}</span>` : ''}
+                  </div>
+                  <div class="demo-item-desc">${p.description || ''}</div>
+                </div>
+              `).join('') || '<div class="meta-dim">Sin presidentes registrados para este estado.</div>'}
+            </div>
           </div>
         `;
       } catch (err) {
