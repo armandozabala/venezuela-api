@@ -29,7 +29,12 @@ app.get('/health', async (request, reply) => {
 // Endpoints para Estados
 app.get('/api/states', async (request, reply) => {
   const states = await prisma.state.findMany({
-    include: { images: true }
+    include: {
+      images: true,
+      tourist_attractions: true,
+      typical_dishes: true,
+      traditions: true
+    }
   });
   return states;
 });
@@ -41,11 +46,44 @@ app.get('/api/states/:id', async (request, reply) => {
     include: {
       images: true,
       cities: true,
-      municipalities: true
+      municipalities: true,
+      tourist_attractions: true,
+      typical_dishes: true,
+      traditions: true
     }
   });
   if (!state) return reply.status(404).send({ error: 'Estado no encontrado' });
   return state;
+});
+
+// Endpoints para Lugares Turísticos
+app.get('/api/attractions', async (request, reply) => {
+  const { state_id } = request.query as { state_id?: string };
+  const attractions = await prisma.touristAttraction.findMany({
+    where: state_id ? { state_id: parseInt(state_id) } : undefined,
+    include: { state: { select: { id: true, name: true, capital: true } } }
+  });
+  return attractions;
+});
+
+// Endpoints para Comidas Típicas
+app.get('/api/dishes', async (request, reply) => {
+  const { state_id } = request.query as { state_id?: string };
+  const dishes = await prisma.typicalDish.findMany({
+    where: state_id ? { state_id: parseInt(state_id) } : undefined,
+    include: { state: { select: { id: true, name: true, capital: true } } }
+  });
+  return dishes;
+});
+
+// Endpoints para Tradiciones
+app.get('/api/traditions', async (request, reply) => {
+  const { state_id } = request.query as { state_id?: string };
+  const traditions = await prisma.tradition.findMany({
+    where: state_id ? { state_id: parseInt(state_id) } : undefined,
+    include: { state: { select: { id: true, name: true, capital: true } } }
+  });
+  return traditions;
 });
 
 // Endpoints para Ciudades
@@ -72,15 +110,29 @@ app.get('/api/search', async (request, reply) => {
   const { q } = request.query as { q: string };
   if (!q) return reply.status(400).send({ error: 'Falta el parámetro q' });
 
-  const states = await prisma.state.findMany({
-    where: { name: { contains: q } }
-  });
-  const cities = await prisma.city.findMany({
-    where: { name: { contains: q } },
-    take: 10
-  });
+  const [states, cities, attractions, dishes, traditions] = await Promise.all([
+    prisma.state.findMany({
+      where: { name: { contains: q } }
+    }),
+    prisma.city.findMany({
+      where: { name: { contains: q } },
+      take: 10
+    }),
+    prisma.touristAttraction.findMany({
+      where: { name: { contains: q } },
+      take: 10
+    }),
+    prisma.typicalDish.findMany({
+      where: { name: { contains: q } },
+      take: 10
+    }),
+    prisma.tradition.findMany({
+      where: { name: { contains: q } },
+      take: 10
+    })
+  ]);
 
-  return { states, cities };
+  return { states, cities, attractions, dishes, traditions };
 });
 
 export default app;

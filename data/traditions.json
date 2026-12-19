@@ -1,0 +1,290 @@
+[
+  {
+    "state_id": 1,
+    "name": "Warime (Fiesta Piaroa)",
+    "description": "Ceremonia sagrada del pueblo piaroa con máscaras tejidas, danzas y cantos rituales para celebrar la abundancia y la armonía con la selva.",
+    "date_or_season": "Época de cosecha"
+  },
+  {
+    "state_id": 1,
+    "name": "Feria Internacional de la Selva y el Orinoco",
+    "description": "Encuentro cultural y artesanal en Puerto Ayacucho que reúne muestras indígenas, gastronomía amazónica y música tradicional.",
+    "date_or_season": "Diciembre"
+  },
+  {
+    "state_id": 2,
+    "name": "Festividades de la Virgen de la Candelaria",
+    "description": "Celebración patronal en Cantaura con misas, procesiones, música oriental y ferias populares.",
+    "date_or_season": "2 de febrero"
+  },
+  {
+    "state_id": 2,
+    "name": "El Pájaro Guarandol y Diversiones Orientales",
+    "description": "Comparsas teatrales y musicales tradicionales que recorren las calles con cantos, bailes y coloridos trajes.",
+    "date_or_season": "Diciembre y Carnaval"
+  },
+  {
+    "state_id": 3,
+    "name": "Fiestas de Elorza",
+    "description": "La mayor celebración de la música llanera en Venezuela, con toros coleados, joropo, contrapunteo y desfiles en honor a San José.",
+    "date_or_season": "19 de marzo"
+  },
+  {
+    "state_id": 3,
+    "name": "El Joropo Llanero y los Toros Coleados",
+    "description": "Expresión musical con arpa, cuatro y maracas acompañada de baile zapateado y competencias tradicionales en mangas de coleo.",
+    "date_or_season": "Todo el año"
+  },
+  {
+    "state_id": 4,
+    "name": "Diablos Danzantes de Chuao y Cata",
+    "description": "Manifestación declarada Patrimonio Cultural Inmaterial de la Humanidad por la UNESCO, con máscaras artesanales y danzas rituales.",
+    "date_or_season": "Corpus Christi (mayo/junio)"
+  },
+  {
+    "state_id": 4,
+    "name": "Tambores de San Juan Bautista",
+    "description": "Vibrante celebración afrovenezolana en Choroní, Ocumare y Cata al ritmo de tambores cumaco y cantos de sirena.",
+    "date_or_season": "23 y 24 de junio"
+  },
+  {
+    "state_id": 5,
+    "name": "Ferias de Nuestra Señora del Pilar",
+    "description": "Fiestas patronales de la ciudad de Barinas con exposiciones ganaderas, toros coleados y festivales de música llanera.",
+    "date_or_season": "Octubre"
+  },
+  {
+    "state_id": 5,
+    "name": "Paradura del Niño en el Piedemonte",
+    "description": "Tradición andina celebrada en Barinitas, Altamira y Calderas con cantos, rosarios y procesiones navideñas.",
+    "date_or_season": "Enero"
+  },
+  {
+    "state_id": 6,
+    "name": "Carnavales de El Callao",
+    "description": "Patrimonio Cultural Inmaterial de la Humanidad (UNESCO), famosos por el calipso, las madamas con trajes coloridos, los mediopintos y diablos.",
+    "date_or_season": "Febrero / Marzo"
+  },
+  {
+    "state_id": 6,
+    "name": "Feria del Orinoco",
+    "description": "Celebración en Ciudad Bolívar coincidiendo con la crecida del río y la pesca de la sapoara.",
+    "date_or_season": "Agosto"
+  },
+  {
+    "state_id": 7,
+    "name": "Baile de la Hamaca",
+    "description": "Tradición popular de Puerto Cabello que mezcla teatro callejero, música de tambores y sátira festiva.",
+    "date_or_season": "Martes de Carnaval"
+  },
+  {
+    "state_id": 7,
+    "name": "Festividades de Nuestra Señora del Socorro",
+    "description": "Celebración patronal de Valencia con misas solemnes en la Catedral y procesiones multitudinarias.",
+    "date_or_season": "13 de noviembre"
+  },
+  {
+    "state_id": 8,
+    "name": "Diablos Danzantes de Tinaquillo",
+    "description": "Cofradía tradicional que rinde culto al Santísimo Sacramento con danzas y máscaras artesanales.",
+    "date_or_season": "Corpus Christi"
+  },
+  {
+    "state_id": 8,
+    "name": "Feria del Mango de San Carlos",
+    "description": "Festividad agrícola y cultural que celebra la cosecha del mango con gastronomía, artesanía y música llanera.",
+    "date_or_season": "Mayo"
+  },
+  {
+    "state_id": 9,
+    "name": "Artesanía Warao en Fibra de Moriche",
+    "description": "Cestería, chinchorros y collares tejidos a mano con fibras naturales teñidas con tintes vegetales.",
+    "date_or_season": "Todo el año"
+  },
+  {
+    "state_id": 9,
+    "name": "Fiestas de la Divina Pastora de Tucupita",
+    "description": "Celebraciones religiosas y culturales con música oriental, danzas y regatas en el caño Manamo.",
+    "date_or_season": "Mayo"
+  },
+  {
+    "state_id": 10,
+    "name": "Baile de las Turas",
+    "description": "Danza ritual de origen indígena ayaman celebrada en la sierra para agradecer por las cosechas de maíz.",
+    "date_or_season": "Septiembre"
+  },
+  {
+    "state_id": 10,
+    "name": "Tambor Coriano y Locos de La Vela",
+    "description": "Colorido desfile de comparsas y máscaras en La Vela de Coro por el Día de los Santos Inocentes.",
+    "date_or_season": "28 de diciembre"
+  },
+  {
+    "state_id": 11,
+    "name": "Velorios de Cruz de Mayo",
+    "description": "Cantos de fulía, décimas y rezos alrededor de cruces adornadas con flores para pedir buenas lluvias.",
+    "date_or_season": "Mayo"
+  },
+  {
+    "state_id": 11,
+    "name": "Ferias de la Candelaria de Valle de la Pascua",
+    "description": "Exposición agropecuaria, toros coleados y conciertos de música llanera.",
+    "date_or_season": "Febrero"
+  },
+  {
+    "state_id": 12,
+    "name": "Procesión de la Divina Pastora",
+    "description": "Peregrinación mariana desde Santa Rosa hasta Barquisimeto que reúne a millones de fieles cada año.",
+    "date_or_season": "14 de enero"
+  },
+  {
+    "state_id": 12,
+    "name": "El Tamunangue (Sones de Negro)",
+    "description": "Suite de siete bailes tradicionales con garrotes y música de cuatros en honor a San Antonio de Padua.",
+    "date_or_season": "13 de junio"
+  },
+  {
+    "state_id": 13,
+    "name": "Feria Internacional del Sol",
+    "description": "La gran fiesta de Mérida con desfiles, música, exposiciones culturales y elección de la Reina del Sol.",
+    "date_or_season": "Febrero / Marzo (Carnaval)"
+  },
+  {
+    "state_id": 13,
+    "name": "La Paradura del Niño",
+    "description": "Hermosa tradición navideña andina con cantos de violín, procesión del Niño Jesús, bizcochuelo y vino de mora.",
+    "date_or_season": "Enero a 2 de febrero"
+  },
+  {
+    "state_id": 14,
+    "name": "Diablos Danzantes de Yare",
+    "description": "La cofradía más famosa de los Diablos Danzantes de Venezuela (Patrimonio UNESCO), con más de 270 años de historia en San Francisco de Yare.",
+    "date_or_season": "Corpus Christi"
+  },
+  {
+    "state_id": 14,
+    "name": "Parranda de San Pedro de Guarenas y Guatire",
+    "description": "Patrimonio Cultural Inmaterial de la Humanidad (UNESCO), con personajes como María Ignacia, coticeros y cantos de promesa.",
+    "date_or_season": "29 de junio"
+  },
+  {
+    "state_id": 15,
+    "name": "El Baile del Mono de Caicara",
+    "description": "Festividad de origen indígena chaima donde miles de personas bailan en fila tomadas de la cintura al ritmo de instrumentos tradicionales.",
+    "date_or_season": "28 de diciembre"
+  },
+  {
+    "state_id": 15,
+    "name": "Carnavales de Maturín",
+    "description": "Conocidos como 'La Fiesta Grande de Oriente', con espectaculares desfiles de carrozas y comparsas.",
+    "date_or_season": "Febrero / Marzo"
+  },
+  {
+    "state_id": 16,
+    "name": "Festividades de la Virgen del Valle",
+    "description": "Patrona de Oriente y de los pescadores; incluye procesiones marítimas en peñeros adornados y misas en El Valle del Espíritu Santo.",
+    "date_or_season": "8 de septiembre"
+  },
+  {
+    "state_id": 16,
+    "name": "Galerón Margariteño y Diversiones",
+    "description": "Cantos de décimas improvisadas con cuatro, mandolina y guitarra que narran la vida isleña.",
+    "date_or_season": "Todo el año"
+  },
+  {
+    "state_id": 17,
+    "name": "Fiestas de la Virgen de Coromoto",
+    "description": "Peregrinaciones nacionales hacia Guanare para conmemorar la aparición y coronación de la Patrona de Venezuela.",
+    "date_or_season": "8 y 11 de septiembre"
+  },
+  {
+    "state_id": 17,
+    "name": "Carnavales Turísticos de Páez (Acarigua)",
+    "description": "Coloridos desfiles de carrozas, comparsas y festivales de música llanera.",
+    "date_or_season": "Febrero / Marzo"
+  },
+  {
+    "state_id": 18,
+    "name": "Carnavales Internacionales de Carúpano",
+    "description": "Uno de los carnavales más famosos de Venezuela, con música de steel band, comparsas y carrozas.",
+    "date_or_season": "Febrero / Marzo"
+  },
+  {
+    "state_id": 18,
+    "name": "Velorios de Cruz de Mayo y Fulías Orientales",
+    "description": "Encuentros comunitarios con cantos tradicionales acompañados de cuatro, mandolina y maracas.",
+    "date_or_season": "Mayo"
+  },
+  {
+    "state_id": 19,
+    "name": "Feria Internacional de San Sebastián (FISS)",
+    "description": "Conocida como la 'Feria Gigante de América', incluye la Vuelta al Táchira en Bicicleta, desfiles y exposiciones.",
+    "date_or_season": "Enero"
+  },
+  {
+    "state_id": 19,
+    "name": "Peregrinación al Santo Cristo de La Grita",
+    "description": "Masiva manifestación de fe andina hacia la Basílica del Espíritu Santo en La Grita.",
+    "date_or_season": "6 de agosto"
+  },
+  {
+    "state_id": 20,
+    "name": "Romería de los Pastores de San Miguel de Boconó",
+    "description": "Tradición centenaria con danzas, máscaras y cantos en honor a los Reyes Magos.",
+    "date_or_season": "Enero"
+  },
+  {
+    "state_id": 20,
+    "name": "Fiestas de Nuestra Señora de la Paz",
+    "description": "Celebraciones patronales en la ciudad de Trujillo con misas, música andina y ferias.",
+    "date_or_season": "24 de enero"
+  },
+  {
+    "state_id": 21,
+    "name": "Diablos Danzantes de Naiguatá",
+    "description": "Patrimonio Cultural Inmaterial de la Humanidad (UNESCO), reconocidos por sus coloridas máscaras de animales marinos y terrestres.",
+    "date_or_season": "Corpus Christi"
+  },
+  {
+    "state_id": 21,
+    "name": "Entierro de la Sardina de Naiguatá",
+    "description": "Alegre comparsa satírica que despide el Carnaval con música, baile y disfraces.",
+    "date_or_season": "Miércoles de Ceniza"
+  },
+  {
+    "state_id": 22,
+    "name": "Baile en Candela (Montaña de Sorte)",
+    "description": "Ritual sincrético en honor a María Lionza donde creyentes caminan sobre brasas encendidas al son de tambores.",
+    "date_or_season": "12 de octubre"
+  },
+  {
+    "state_id": 22,
+    "name": "Ferias de Mayo de San Felipe",
+    "description": "Una de las ferias más antiguas de Venezuela, con exposiciones agrícolas, ganaderas y eventos culturales.",
+    "date_or_season": "Mayo"
+  },
+  {
+    "state_id": 23,
+    "name": "Feria de La Chinita",
+    "description": "La fiesta más grande del Zulia en honor a la Virgen de Chiquinquirá, con el famoso Amanecer Gaitero y el Juego de La Chinita en béisbol.",
+    "date_or_season": "18 de noviembre"
+  },
+  {
+    "state_id": 23,
+    "name": "La Gaita Zuliana",
+    "description": "Género musical emblemático interpretado con furro, tambora, charrasca y cuatro, alma de la Navidad venezolana.",
+    "date_or_season": "Octubre a diciembre"
+  },
+  {
+    "state_id": 24,
+    "name": "Patinatas Navideñas y Misas de Aguinaldo",
+    "description": "Tradición caraqueña de madrugada con aguinaldos, gaitas, chocolate caliente y paseos en patines por bulevares y plazas.",
+    "date_or_season": "Diciembre"
+  },
+  {
+    "state_id": 24,
+    "name": "Procesión del Nazareno de San Pablo",
+    "description": "Multitudinaria procesión en la Basílica de Santa Teresa con miles de fieles vestidos de morado.",
+    "date_or_season": "Miércoles Santo"
+  }
+]

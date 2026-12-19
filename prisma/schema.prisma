@@ -8,24 +8,32 @@ datasource db {
 }
 
 model State {
-  id             Int      @id @default(autoincrement())
-  name           String   @unique
-  capital        String
-  description    String?  @db.Text
-  cover_image_url String? @db.Text
+  id                  Int      @id @default(autoincrement())
+  name                String   @unique
+  capital             String
+  iso_code            String?  // Ej: VE-X
+  description         String?  @db.Text
+  cover_image_url     String?  @db.Text
   
-  // Nuevos campos estilo API Colombia
-  surface        Float?   // En km2
-  population     Int?     // Población estimada
-  phone_prefix   String?  // Ej: 0212
-  region         String?  // Región Político-Administrativa
+  // Datos demográficos y geográficos
+  surface             Float?   // En km2
+  population          Int?     // Población estimada
+  phone_prefix        String?  // Ej: 0212
+  region              String?  // Región Político-Administrativa
+  latitude            Float?   // Latitud geográfica
+  longitude           Float?   // Longitud geográfica
+  geographic_location String?  @db.Text // Límites y ubicación geográfica
+  climate             String?  @db.Text // Clima predominante
+  economy             String?  @db.Text // Principales actividades económicas
   
-  cities         City[]
-  municipalities Municipality[]
-  images         LocationImage[]
+  cities              City[]
+  municipalities      Municipality[]
+  images              LocationImage[]
   tourist_attractions TouristAttraction[]
-  presidents     President[]
-  airports       Airport[]
+  typical_dishes      TypicalDish[]
+  traditions          Tradition[]
+  presidents          President[]
+  airports            Airport[]
 }
 
 model Municipality {
@@ -66,12 +74,35 @@ model TouristAttraction {
   id          Int      @id @default(autoincrement())
   name        String
   description String?  @db.Text
+  category    String?  // Ej: Parque Nacional, Playa, Monumento, Cultural
+  location    String?  // Ubicación específica dentro del estado
   images      String?  @db.Text // JSON list of URLs or single URL
   
   state_id    Int?
   state       State?   @relation(fields: [state_id], references: [id], onDelete: SetNull)
   city_id     Int?
   city        City?    @relation(fields: [city_id], references: [id], onDelete: SetNull)
+}
+
+model TypicalDish {
+  id          Int      @id @default(autoincrement())
+  name        String
+  description String?  @db.Text
+  ingredients String?  @db.Text
+  image_url   String?  @db.Text
+  
+  state_id    Int
+  state       State    @relation(fields: [state_id], references: [id], onDelete: Cascade)
+}
+
+model Tradition {
+  id             Int      @id @default(autoincrement())
+  name           String
+  description    String?  @db.Text
+  date_or_season String?  // Ej: "24 de junio", "Semana Santa", "Diciembre"
+  
+  state_id       Int
+  state          State    @relation(fields: [state_id], references: [id], onDelete: Cascade)
 }
 
 model Airport {

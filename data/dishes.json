@@ -1,0 +1,434 @@
+[
+  {
+    "state_id": 1,
+    "name": "Pescado a la brasa (Pavana o Morocoto)",
+    "description": "Pescados de río frescos asados a la leña, servidos tradicionalmente con casabe y ajicero picante.",
+    "ingredients": "Morocoto o pavón, sal, limón, casabe, ají dulce y picante"
+  },
+  {
+    "state_id": 1,
+    "name": "Mañoco y Casabe",
+    "description": "Derivados tradicionales de la yuca amarga procesada en sebucán; el mañoco es harina granulada tostada y el casabe es una torta crujiente.",
+    "ingredients": "Yuca amarga rallada, prensada y tostada en budare"
+  },
+  {
+    "state_id": 1,
+    "name": "Catara",
+    "description": "Salsa picante tradicional elaborada con el jugo cocido de la yuca amarga (yare), ajíes amazónicos y hormigas bachaco.",
+    "ingredients": "Yare de yuca, ají picante amazónico, especias, bachacos"
+  },
+  {
+    "state_id": 2,
+    "name": "Pastel de Chucho o Raya",
+    "description": "Clásico plato oriental en capas de pescado guisado, plátano maduro frito y queso gratinado.",
+    "ingredients": "Pescado (chucho o raya), plátano maduro, ají dulce, cebolla, papelón, queso"
+  },
+  {
+    "state_id": 2,
+    "name": "Empanadas de Cazón",
+    "description": "Crujientes empanadas de harina de maíz rellenas de cazón guisado con ají dulce y onoto, infaltables en las playas orientales.",
+    "ingredients": "Harina de maíz precocida, cazón desmechado, ají dulce, ajo, cebolla, onoto"
+  },
+  {
+    "state_id": 2,
+    "name": "Hervido de Pescado Oriental",
+    "description": "Sopa sustanciosa de pescado fresco del Caribe con verduras locales y un toque de limón y ají.",
+    "ingredients": "Pescado de mar, ocumo, auyama, yuca, plátano verde, cilantro, ají dulce"
+  },
+  {
+    "state_id": 3,
+    "name": "Carne en Vara",
+    "description": "Cortes de res ensartados en varas de madera y asados lentamente a las brasas de leña, servidos con yuca sancochada y guasacaca.",
+    "ingredients": "Carne de res, sal gruesa, yuca, limón, guasacaca"
+  },
+  {
+    "state_id": 3,
+    "name": "Pisillo de Chigüire o Baba",
+    "description": "Carne seca y desmechada guisada con aliños criollos, plato emblemático de la Semana Santa llanera.",
+    "ingredients": "Carne seca desmechada, cebolla, ajo, ají dulce, pimentón, onoto"
+  },
+  {
+    "state_id": 3,
+    "name": "Queso Llanero y Cachapa",
+    "description": "Cachapas de maíz tierno servidas con abundante queso de mano o queso llanero salado recién cuajado.",
+    "ingredients": "Maíz tierno, leche, sal, queso llanero fresco, mantequilla"
+  },
+  {
+    "state_id": 4,
+    "name": "Albóndigas y Salchichas Alemanas con Chucrut",
+    "description": "Herencia gastronómica de la Colonia Tovar, servidas con puré de papas, mostaza artesanal y cerveza local.",
+    "ingredients": "Salchichas artesanales, repollo fermentado, papas, especias"
+  },
+  {
+    "state_id": 4,
+    "name": "Pescado Frito con Tostones en Choroní",
+    "description": "Pargo o catalana recién pescados, fritos hasta quedar crujientes y acompañados de tostones, ensalada rallada y arepitas.",
+    "ingredients": "Pescado fresco, plátano verde, repollo, zanahoria, limón"
+  },
+  {
+    "state_id": 4,
+    "name": "Fresas con Crema y Chocolate de Chuao",
+    "description": "Postres icónicos del estado: fresas frescas de montaña con crema batida y bombones artesanales de cacao de Chuao.",
+    "ingredients": "Fresas frescas, crema de leche, azúcar, cacao criollo de Chuao"
+  },
+  {
+    "state_id": 5,
+    "name": "Ternera a la Llanera",
+    "description": "Carne tierna de becerro asada lentamente al carbón, acompañada de yuca, guasacaca y picante criollo.",
+    "ingredients": "Carne de ternera, sal, ajo, yuca, aguacate"
+  },
+  {
+    "state_id": 5,
+    "name": "Sancocho de Bagre o Curito",
+    "description": "Sopa tradicional de pescado de río muy apreciada en las zonas ribereñas de Barinas.",
+    "ingredients": "Bagre o curito, plátano verde, yuca, ocumo, cilantro, ají dulce"
+  },
+  {
+    "state_id": 5,
+    "name": "Dulce de Lechosa y Majarete",
+    "description": "Postres caseros típicos de las mesas barinesas, especialmente en festividades.",
+    "ingredients": "Lechosa verde, papelón, clavos de olor, coco, harina de maíz"
+  },
+  {
+    "state_id": 6,
+    "name": "Sapoara Frita o Rellena",
+    "description": "Pescado emblemático del río Orinoco que solo se captura en agosto; cuenta la leyenda que quien come su cabeza se queda a vivir en Ciudad Bolívar.",
+    "ingredients": "Sapoara fresca, sal, limón, ajo, ensalada y casabe"
+  },
+  {
+    "state_id": 6,
+    "name": "Palo a Pique Guayanés",
+    "description": "Guiso tradicional de frijoles con arroz, carne de res o cerdo, papelón y especias.",
+    "ingredients": "Frijol bayo, arroz, carne de res o cochino, papelón, ají dulce, cebolla"
+  },
+  {
+    "state_id": 6,
+    "name": "Pelao Guayanés",
+    "description": "Arroz meloso cocido con gallina o pollo, papelón, aceitunas, alcaparras y aliños criollos.",
+    "ingredients": "Gallina o pollo, arroz, papelón, alcaparras, aceitunas, onoto"
+  },
+  {
+    "state_id": 7,
+    "name": "Panelas de San Joaquín",
+    "description": "Bizcochos dulces y crujientes horneados dos veces, orgullo gastronómico del municipio San Joaquín desde el siglo XIX.",
+    "ingredients": "Harina de trigo, huevos, azúcar, vainilla"
+  },
+  {
+    "state_id": 7,
+    "name": "Chicha de Maíz y Sancocho de Pargo",
+    "description": "Platos tradicionales presentes tanto en los valles valencianos como en la costa de Puerto Cabello.",
+    "ingredients": "Pargo fresco, verduras criollas, cilantro, maíz pilado"
+  },
+  {
+    "state_id": 7,
+    "name": "Torta de Naranja de los Valles Altos",
+    "description": "Postre aromático elaborado con las famosas naranjas cultivadas en Bejuma, Montalbán y Miranda.",
+    "ingredients": "Naranjas frescas, harina, huevos, azúcar, mantequilla"
+  },
+  {
+    "state_id": 8,
+    "name": "Pabellón Llanero y Carne Asada",
+    "description": "Versión llanera con carne guisada o pisillo, arroz, caraotas y tajadas, acompañada de queso fresco.",
+    "ingredients": "Carne de res, caraotas negras, arroz, plátano maduro, queso"
+  },
+  {
+    "state_id": 8,
+    "name": "Majarete y Jalea de Mango",
+    "description": "Dulces criollos muy populares gracias a la abundante producción de mangos en el estado.",
+    "ingredients": "Mango verde, azúcar, maíz, leche de coco, canela"
+  },
+  {
+    "state_id": 8,
+    "name": "Pastel de Morrocoy o Pescado de Río",
+    "description": "Preparaciones tradicionales de las zonas rurales y riberas del río Cojedes.",
+    "ingredients": "Pescado de río, papa, huevo, aliños criollos, onoto"
+  },
+  {
+    "state_id": 9,
+    "name": "Busco o Curito en Coco",
+    "description": "Pescado de río cocinado en cremosa salsa de leche de coco con ají dulce y especias.",
+    "ingredients": "Pescado busco o curito, leche de coco, ají dulce, cebolla, cilantro"
+  },
+  {
+    "state_id": 9,
+    "name": "Tarkari de Chivo o Pollo",
+    "description": "Guiso aromático al curry heredado de la influencia antillana y trinitaria en el oriente venezolano.",
+    "ingredients": "Pollo o chivo, curry, ajo, cebolla, pimentón, aceite"
+  },
+  {
+    "state_id": 9,
+    "name": "Moriche y Yuruma",
+    "description": "Alimentos tradicionales del pueblo warao obtenidos de la palma de moriche, el 'árbol de la vida' del delta.",
+    "ingredients": "Fruto y fécula de palma de moriche"
+  },
+  {
+    "state_id": 10,
+    "name": "Chivo en Coco",
+    "description": "Plato insignia falconiano: carne de chivo guisada lentamente en leche de coco con curry, ají dulce y especias.",
+    "ingredients": "Carne de chivo, leche de coco, cebolla, ajo, ají dulce, curry, onoto"
+  },
+  {
+    "state_id": 10,
+    "name": "Arepa Pelada",
+    "description": "Arepa artesanal elaborada con maíz pilado cocido con ceniza o cal, de textura suave y sabor inconfundible.",
+    "ingredients": "Maíz blanco pelado, sal, agua"
+  },
+  {
+    "state_id": 10,
+    "name": "Dulce de Leche de Cabra y Cocuy Pecayero",
+    "description": "Manjar tradicional de leche de cabra y el famoso destilado artesanal de agave con Denominación de Origen Controlada.",
+    "ingredients": "Leche de cabra, azúcar, agave cocuy"
+  },
+  {
+    "state_id": 11,
+    "name": "Pisillo Guariqueño",
+    "description": "Carne de res o pescado seco desmechado y sofrito con aliños criollos, servido con arepa o casabe.",
+    "ingredients": "Carne seca, cebolla, ají dulce, ajo, pimentón, onoto"
+  },
+  {
+    "state_id": 11,
+    "name": "Mondongo Llanero",
+    "description": "Sopa espesa y aromática de panza y patas de res con verduras y un toque de limón.",
+    "ingredients": "Panza de res, yuca, ocumo, papa, auyama, repollo, cilantro"
+  },
+  {
+    "state_id": 11,
+    "name": "Queso de Mano y Cachapa",
+    "description": "Uno de los quesos más suaves y famosos de Venezuela, elaborado artesanalmente en los hatos guariqueños.",
+    "ingredients": "Leche fresca de vaca, cuajo, maíz tierno"
+  },
+  {
+    "state_id": 12,
+    "name": "Tostada Caroreña",
+    "description": "Arepa frita rellena de carne mechada o caraotas, cubierta con queso rallado, tajadas, aguacate y salsa rosada.",
+    "ingredients": "Arepa frita, carne mechada, caraotas, plátano maduro, queso, salsa"
+  },
+  {
+    "state_id": 12,
+    "name": "Mondongo de Chivo",
+    "description": "Sopa tradicional larense preparada con vísceras y patas de chivo, verduras y especias locales.",
+    "ingredients": "Chivo, papa, yuca, garbanzos, ají dulce, cilantro"
+  },
+  {
+    "state_id": 12,
+    "name": "Suero de Leche y Acemitas Tocuyanas",
+    "description": "Panecillos dulces con papelón y anís acompañados del cremoso suero de leche larense.",
+    "ingredients": "Harina de trigo, papelón, anís, leche fermentada con sal"
+  },
+  {
+    "state_id": 13,
+    "name": "Pisca Andina",
+    "description": "Sopa reconfortante de desayuno hecha con caldo de pollo o agua, papas, cilantro, cebollín, leche, queso ahumado y huevo.",
+    "ingredients": "Papas, cilantro, cebollín, leche, queso ahumado, huevo"
+  },
+  {
+    "state_id": 13,
+    "name": "Trucha a la Plancha o al Ajillo",
+    "description": "Trucha fresca criada en las aguas heladas de los ríos andinos, servida con papas al vapor y ensalada.",
+    "ingredients": "Trucha fresca, ajo, mantequilla, perejil, limón"
+  },
+  {
+    "state_id": 13,
+    "name": "Arepas de Trigo y Dulces Abrillantados",
+    "description": "Arepas suaves de harina de trigo hechas en budare y los famosos dulces de leche moldeados en forma de frutas.",
+    "ingredients": "Harina de trigo, leche, mantequilla, azúcar, colorantes naturales"
+  },
+  {
+    "state_id": 14,
+    "name": "Cafunga Barloventeña",
+    "description": "Postre afrovenezolano elaborado con cambur maduro, coco rallado, papelón y anís, envuelto y horneado en hoja de plátano.",
+    "ingredients": "Cambur maduro, coco rallado, papelón, harina, anís, hoja de plátano"
+  },
+  {
+    "state_id": 14,
+    "name": "Sancocho de Pescado y Lebranche Asado",
+    "description": "Especialidades costeras de Higuerote y Carenero servidas con tostones y ensalada.",
+    "ingredients": "Lebranche o pargo, plátano verde, limón, cilantro"
+  },
+  {
+    "state_id": 14,
+    "name": "Cachapa con Queso de Mano de los Altos Mirandinos",
+    "description": "Clásico paseo gastronómico en la carretera Panamericana y San Pedro de los Altos.",
+    "ingredients": "Maíz tierno, queso de mano, cochino frito"
+  },
+  {
+    "state_id": 15,
+    "name": "Sancocho de Cangrejo de Río y Guaraguara",
+    "description": "Sopas tradicionales de las zonas fluviales y montañosas de Monagas.",
+    "ingredients": "Cangrejo de río o guaraguara, ocumo, yuca, plátano verde, ají dulce"
+  },
+  {
+    "state_id": 15,
+    "name": "Casabe con Naiboa",
+    "description": "Torta de casabe rellena con papelón rallado y queso blanco, horneada hasta derretirse.",
+    "ingredients": "Casabe, papelón, queso blanco rallado, anís"
+  },
+  {
+    "state_id": 15,
+    "name": "Fresas y Café de Caripe",
+    "description": "Productos emblemáticos del clima fresco de Caripe, junto a mermeladas artesanales.",
+    "ingredients": "Café arábica de altura, fresas frescas, crema"
+  },
+  {
+    "state_id": 16,
+    "name": "Pastel de Chucho",
+    "description": "Obra maestra de la cocina margariteña creada con pescado guisado (chucho o raya), plátano maduro, papelón y queso.",
+    "ingredients": "Chucho, plátano maduro, ají margariteño, papelón, queso"
+  },
+  {
+    "state_id": 16,
+    "name": "Empanadas de Cazón y Pabellón Margariteño",
+    "description": "El clásico pabellón criollo pero con cazón guisado en lugar de carne mechada.",
+    "ingredients": "Cazón, arroz, caraotas negras, tajadas de plátano maduro"
+  },
+  {
+    "state_id": 16,
+    "name": "Rompecolchón y Consomé de Chipichipi",
+    "description": "Cóctel de mariscos frescos en vinagreta picante y caldo concentrado de almejas locales.",
+    "ingredients": "Ostras, pulpo, calamar, pepitonas, chipichipi, limón, ají"
+  },
+  {
+    "state_id": 17,
+    "name": "Cruzado Llanero",
+    "description": "Sopa sustanciosa que combina carne de res y gallina con abundantes verduras criollas.",
+    "ingredients": "Carne de res, gallina, yuca, ocumo, ñame, plátano verde, cilantro"
+  },
+  {
+    "state_id": 17,
+    "name": "Coporo Frito o Asado",
+    "description": "Pescado típico de los ríos portugueseños servido con arepa, yuca y ensalada.",
+    "ingredients": "Coporo fresco, sal, ajo, limón"
+  },
+  {
+    "state_id": 17,
+    "name": "Chicha de Maíz y Queso de Mano",
+    "description": "Bebida refrescante de maíz pilado y quesos artesanales producidos en las fincas locales.",
+    "ingredients": "Maíz, leche, azúcar, canela, queso fresco"
+  },
+  {
+    "state_id": 18,
+    "name": "Sancocho de Pescado Sucrense",
+    "description": "Sopa emblemática preparada con pescado fresco recién salido del mar, ají dulce y verduras.",
+    "ingredients": "Pargo o carite, ocumo chino, yuca, plátano verde, ají dulce, limón"
+  },
+  {
+    "state_id": 18,
+    "name": "Chorizo Carupanero y Empanadas de Mejillón",
+    "description": "Embutido artesanal especiado famoso en Carúpano y empanadas rellenas de mariscos frescos.",
+    "ingredients": "Carne de cerdo, ajo, pimienta, mejillones, harina de maíz"
+  },
+  {
+    "state_id": 18,
+    "name": "Chocolate Artesanal de Paria",
+    "description": "Elaborado con cacao criollo y trinitario de Paria, reconocido entre los mejores del mundo.",
+    "ingredients": "Cacao fino de aroma de Paria, azúcar"
+  },
+  {
+    "state_id": 19,
+    "name": "Pisca Andina Tachirense",
+    "description": "Caldo aromático de papas, cilantro, cebollín, leche, queso ahumado y huevo, desayuno imprescindible en el Táchira.",
+    "ingredients": "Papas, cilantro, cebollín, queso ahumado, leche, huevo"
+  },
+  {
+    "state_id": 19,
+    "name": "Pasteles Andinos",
+    "description": "Empanadas de masa fina de harina de trigo fritas, rellenas de carne molida con arroz, queso o pollo.",
+    "ingredients": "Harina de trigo, carne molida, arroz, huevo cocido, queso"
+  },
+  {
+    "state_id": 19,
+    "name": "Chicha Andina y Calentao",
+    "description": "Chicha fermentada de maíz con papelón y piña, y el 'calentao', bebida caliente de miche con especias para el frío.",
+    "ingredients": "Maíz, papelón, piña, miche andino, canela, clavos"
+  },
+  {
+    "state_id": 20,
+    "name": "Mojo Trujillano",
+    "description": "Guiso cremoso de huevos revueltos con leche, queso blanco, ají dulce, tomate y cilantro, ideal para acompañar arepas de maíz o trigo.",
+    "ingredients": "Huevos, leche, queso blanco, tomate, cebolla, cilantro, ají"
+  },
+  {
+    "state_id": 20,
+    "name": "Mondongo y Sopa de Arvejas",
+    "description": "Platos calientes tradicionales de las mesas montañesas trujillanas.",
+    "ingredients": "Arvejas, costilla de res o cerdo, papas, cilantro"
+  },
+  {
+    "state_id": 20,
+    "name": "Curruchete",
+    "description": "Dulce tradicional de la noche de San Juan hecho con papelón derretido, queso fresco y pan o casabe.",
+    "ingredients": "Papelón, queso blanco, pan duro, clavos de olor, canela"
+  },
+  {
+    "state_id": 21,
+    "name": "Pescado Frito con Tostones y Ensalada Rayada",
+    "description": "El clásico infaltable de los kioscos playeros guaireños: pargo, corocoro o catalana recién pescados.",
+    "ingredients": "Pescado fresco, plátano verde, repollo, zanahoria, limón"
+  },
+  {
+    "state_id": 21,
+    "name": "Vuelve a la Vida y Fosforera",
+    "description": "Cóctel de mariscos frescos y sopa marina vigorizante típica de la costa central.",
+    "ingredients": "Camarones, calamares, pulpo, chipichipi, cebolla, cilantro, limón"
+  },
+  {
+    "state_id": 21,
+    "name": "Empanadas de Pescado y Cazón",
+    "description": "Desayuno tradicional frente al mar en Macuto, Caraballeda y Naiguatá.",
+    "ingredients": "Harina de maíz, cazón guisado, ají dulce, ajo"
+  },
+  {
+    "state_id": 22,
+    "name": "Bollitos Pelones y Hallacas de Quinchoncho",
+    "description": "Platos tradicionales de la cocina yaracuyana preparados con ingredientes locales.",
+    "ingredients": "Harina de maíz, carne guisada, quinchoncho, salsa de tomate"
+  },
+  {
+    "state_id": 22,
+    "name": "Sancocho de Gallina y Cachapa con Queso",
+    "description": "Clásicos de las posadas y campos agrícolas del valle de Yaracuy.",
+    "ingredients": "Gallina criolla, verduras, maíz tierno, queso fresco"
+  },
+  {
+    "state_id": 22,
+    "name": "Bollos de Maíz Tierno (Hallaquitas de Chicharrón)",
+    "description": "Acompañante tradicional envuelto en hojas de maíz.",
+    "ingredients": "Maíz tierno, chicharrón, sal, mantequilla"
+  },
+  {
+    "state_id": 23,
+    "name": "Patacón Zuliano",
+    "description": "Dos grandes tostones de plátano verde o maduro frito que sirven de pan para carne mechada, pollo o pernil, queso, jamón, repollo y salsas.",
+    "ingredients": "Plátano verde o maduro, carne mechada, queso de mano, repollo, salsas"
+  },
+  {
+    "state_id": 23,
+    "name": "Mojito en Coco",
+    "description": "Pescado desmechado (corvina o curvinata) guisado en leche de coco con ají dulce, cebolla y onoto.",
+    "ingredients": "Pescado blanco, leche de coco, cebolla, ají dulce, pimentón, onoto"
+  },
+  {
+    "state_id": 23,
+    "name": "Tequeños, Pastelitos Maracuchos y Huevos Chimbos",
+    "description": "Clásicos desayunos fritos y el famoso postre zuliano de yemas de huevo en almíbar con ron.",
+    "ingredients": "Harina de trigo, queso blanco, yemas de huevo, azúcar, ron"
+  },
+  {
+    "state_id": 24,
+    "name": "Asado Negro Caraqueño",
+    "description": "Muchacho redondo sellado en papelón caramelizado y cocinado lentamente en salsa oscura con vino y especias.",
+    "ingredients": "Muchacho redondo, papelón, cebolla, ajo, ají dulce, vino tinto"
+  },
+  {
+    "state_id": 24,
+    "name": "Pabellón Criollo y Arepas (Reina Pepiada)",
+    "description": "El plato nacional venezolano y la célebre arepa rellena de pollo mechado con aguacate y mayonesa nacida en Caracas.",
+    "ingredients": "Harina de maíz, pollo, aguacate, mayonesa, carne mechada, caraotas, arroz, tajadas"
+  },
+  {
+    "state_id": 24,
+    "name": "Quesillo y Torta Tres Leches",
+    "description": "Postres infaltables de las mesas y pastelerías tradicionales caraqueñas.",
+    "ingredients": "Huevos, leche condensada, leche, azúcar caramelizada, vainilla"
+  }
+]

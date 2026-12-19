@@ -6,41 +6,60 @@ const prisma = new PrismaClient();
 
 async function main() {
   console.log('Seeding database...');
-  
+
   const dataDir = path.join(__dirname, '../data');
-  
+
   // 1. Leer archivos JSON
   const states = JSON.parse(fs.readFileSync(path.join(dataDir, 'states.json'), 'utf-8'));
   const municipalities = JSON.parse(fs.readFileSync(path.join(dataDir, 'municipalities.json'), 'utf-8'));
   const cities = JSON.parse(fs.readFileSync(path.join(dataDir, 'cities.json'), 'utf-8'));
   const parishes = JSON.parse(fs.readFileSync(path.join(dataDir, 'parishes.json'), 'utf-8'));
   const images = JSON.parse(fs.readFileSync(path.join(dataDir, 'images.json'), 'utf-8'));
+  const attractions = JSON.parse(fs.readFileSync(path.join(dataDir, 'attractions.json'), 'utf-8'));
+  const dishes = JSON.parse(fs.readFileSync(path.join(dataDir, 'dishes.json'), 'utf-8'));
+  const traditions = JSON.parse(fs.readFileSync(path.join(dataDir, 'traditions.json'), 'utf-8'));
 
-  // 2. Insertar Estados
-  console.log(`Inserting ${states.length} states...`);
+  // 2. Insertar / Actualizar Estados
+  console.log(`Upserting ${states.length} states...`);
   for (const s of states) {
-    const img = images.find((i: any) => i.state === s.name);
+    const img = images.find((i: any) => i.state_id === s.id || i.state === s.name);
+    const coverUrl = s.cover_image_url || (img ? img.url : null);
+
     await prisma.state.upsert({
       where: { id: s.id },
       update: {
-        cover_image_url: img ? img.url : null,
+        name: s.name,
+        capital: s.capital,
+        iso_code: s.iso_code ?? null,
+        cover_image_url: coverUrl,
         description: s.description,
         surface: s.surface,
         population: s.population,
         phone_prefix: s.phone_prefix,
-        region: s.region
+        region: s.region,
+        latitude: s.latitude ?? null,
+        longitude: s.longitude ?? null,
+        geographic_location: s.geographic_location ?? null,
+        climate: s.climate ?? null,
+        economy: s.economy ?? null,
       },
       create: {
         id: s.id,
         name: s.name,
         capital: s.capital,
-        cover_image_url: img ? img.url : null,
+        iso_code: s.iso_code ?? null,
+        cover_image_url: coverUrl,
         description: s.description,
         surface: s.surface,
         population: s.population,
         phone_prefix: s.phone_prefix,
-        region: s.region
-      }
+        region: s.region,
+        latitude: s.latitude ?? null,
+        longitude: s.longitude ?? null,
+        geographic_location: s.geographic_location ?? null,
+        climate: s.climate ?? null,
+        economy: s.economy ?? null,
+      },
     });
   }
 
@@ -50,7 +69,7 @@ async function main() {
     data: municipalities.map((m: any) => ({
       id: m.id,
       name: m.name,
-      state_id: m.state_id
+      state_id: m.state_id,
     })),
     skipDuplicates: true,
   });
@@ -61,14 +80,13 @@ async function main() {
     data: cities.map((c: any) => ({
       id: c.id,
       name: c.name,
-      state_id: c.state_id
+      state_id: c.state_id,
     })),
     skipDuplicates: true,
   });
 
   // 5. Insertar Parroquias
   console.log(`Inserting ${parishes.length} parishes...`);
-  // Insertar en lotes si son muchas (SQLite/MySQL pueden tener límites de placeholders)
   const chunkSize = 1000;
   for (let i = 0; i < parishes.length; i += chunkSize) {
     const chunk = parishes.slice(i, i + chunkSize);
@@ -76,29 +94,65 @@ async function main() {
       data: chunk.map((p: any) => ({
         id: p.id,
         name: p.name,
-        municipality_id: p.municipality_id
+        municipality_id: p.municipality_id,
       })),
       skipDuplicates: true,
     });
   }
-  
-  // 6. Insertar Imágenes como registro
-  console.log(`Inserting images...`);
-  for (const img of images) {
-    const state = await prisma.state.findUnique({ where: { name: img.state } });
-    if (state) {
-      await prisma.locationImage.create({
-        data: {
-          url: img.url,
-          location_type: 'State',
-          state_id: state.id,
-          description: `Bandera del estado ${state.name}`
-        }
-      });
-    }
-  }
 
-  console.log('Seeding finished.');
+  // 6. Reemplazar Imágenes de estados (idempotente)
+  console.log(`Inserting ${images.length} images...`);
+  await prisma.locationImage.deleteMany({ where: { location_type: 'State' } });
+  await prisma.locationImage.createMany({
+    data: images.map((img: any) => ({
+      url: img.url,
+      location_type: 'State',
+      state_id: img.state_id,
+      description: img.description || `Lugar representativo del estado ${img.state}`,
+      author_credit: img.author_credit || 'Wikimedia Commons',
+    })),
+  });
+
+  // 7. Reemplazar Lugares Turísticos (idempotente)
+  console.log(`Inserting ${attractions.length} tourist attractions...`);
+  await prisma.touristAttraction.deleteMany({});
+  await prisma.touristAttraction.createMany({
+    data: attractions.map((a: any) => ({
+      name: a.name,
+      description: a.description,
+      category: a.category ?? null,
+      location: a.location ?? null,
+      images: a.images ?? null,
+      state_id: a.state_id,
+    })),
+  });
+
+  // 8. Reemplazar Comidas Típicas (idempotente)
+  console.log(`Inserting ${dishes.length} typical dishes...`);
+  await prisma.typicalDish.deleteMany({});
+  await prisma.typicalDish.createMany({
+    data: dishes.map((d: any) => ({
+      name: d.name,
+      description: d.description,
+      ingredients: d.ingredients ?? null,
+      image_url: d.image_url ?? null,
+      state_id: d.state_id,
+    })),
+  });
+
+  // 9. Reemplazar Tradiciones (idempotente)
+  console.log(`Inserting ${traditions.length} traditions...`);
+  await prisma.tradition.deleteMany({});
+  await prisma.tradition.createMany({
+    data: traditions.map((t: any) => ({
+      name: t.name,
+      description: t.description,
+      date_or_season: t.date_or_season ?? null,
+      state_id: t.state_id,
+    })),
+  });
+
+  console.log('Seeding finished successfully!');
 }
 
 main()
