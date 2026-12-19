@@ -652,9 +652,10 @@
 
     /* ── PLAYGROUND ── */
     .playground-shell {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
+      background: #ffffff;
+      border: 1px solid var(--border-strong);
       border-radius: var(--radius);
+      box-shadow: 0 12px 32px rgba(15, 23, 42, 0.06);
       overflow: hidden;
     }
     .pg-toolbar {
@@ -662,6 +663,7 @@
       align-items: center;
       gap: 10px;
       padding: 14px 16px;
+      background: #ffffff;
       border-bottom: 1px solid var(--border);
       flex-wrap: wrap;
     }
@@ -670,15 +672,21 @@
       min-width: 240px;
       display: flex;
       align-items: center;
-      background: var(--bg-code);
+      background: #f8fafc;
       border: 1px solid var(--border-strong);
       border-radius: 9px;
       padding: 0 12px;
+      transition: border-color 0.15s, box-shadow 0.15s;
+    }
+    .pg-input-wrap:focus-within {
+      border-color: var(--cobalt);
+      box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+      background: #ffffff;
     }
     .pg-prefix {
       font-family: var(--font-mono);
       font-size: 0.82rem;
-      color: var(--dim);
+      color: #64748b;
       white-space: nowrap;
       user-select: none;
     }
@@ -686,9 +694,10 @@
       flex: 1;
       background: transparent;
       border: none;
-      color: var(--text);
+      color: #0f172a;
       font-family: var(--font-mono);
       font-size: 0.86rem;
+      font-weight: 500;
       padding: 9px 6px;
       outline: none;
     }
@@ -697,29 +706,35 @@
       gap: 8px;
       padding: 10px 16px;
       border-bottom: 1px solid var(--border);
-      background: #f8fafc;
+      background: #f1f5f9;
       overflow-x: auto;
     }
     .preset-chip {
       font-family: var(--font-mono);
       font-size: 0.74rem;
-      color: var(--muted);
+      color: #334155;
       background: #ffffff;
-      border: 1px solid var(--border);
-      padding: 4px 10px;
+      border: 1px solid var(--border-strong);
+      padding: 4px 11px;
       border-radius: 999px;
       cursor: pointer;
       white-space: nowrap;
       transition: all 0.15s;
     }
-    .preset-chip:hover { color: var(--text); border-color: var(--cobalt); }
+    .preset-chip:hover { color: #1d4ed8; border-color: var(--cobalt); background: #eff6ff; }
     .pg-output {
-      background: var(--bg-code);
+      background: #0f172a;
       color: #e2e8f0;
       padding: 20px;
       min-height: 180px;
       max-height: 440px;
       overflow: auto;
+    }
+    .pg-output .placeholder-msg {
+      color: #94a3b8;
+    }
+    .pg-output .placeholder-msg strong {
+      color: #f8fafc;
     }
 
     /* ── CLIENT DEMO (WEB / MOBILE) ── */
