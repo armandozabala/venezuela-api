@@ -1,0 +1,74 @@
+[
+  {
+    "name": "Año Nuevo",
+    "date": "01-01",
+    "type": "Nacional",
+    "description": "Celebración del inicio del año calendario en todo el territorio nacional."
+  },
+  {
+    "name": "Lunes y Martes de Carnaval",
+    "date": "Variable (Febrero/Marzo)",
+    "type": "Nacional",
+    "description": "Festividades tradicionales de Carnaval con comparsas, desfiles y celebraciones populares, especialmente famosas en El Callao y Carúpano."
+  },
+  {
+    "name": "Jueves y Viernes Santo",
+    "date": "Variable (Marzo/Abril)",
+    "type": "Religioso",
+    "description": "Días centrales de la Semana Santa conmemorados con procesiones y tradiciones religiosas en todo el país."
+  },
+  {
+    "name": "Declaración de la Independencia",
+    "date": "04-19",
+    "type": "Cívico",
+    "description": "Conmemora los sucesos del 19 de abril de 1810 en Caracas, inicio del proceso emancipador de Venezuela."
+  },
+  {
+    "name": "Día Internacional del Trabajador",
+    "date": "05-01",
+    "type": "Nacional",
+    "description": "Conmemoración del Día del Trabajador y los derechos laborales."
+  },
+  {
+    "name": "Batalla de Carabobo",
+    "date": "06-24",
+    "type": "Cívico",
+    "description": "Conmemora la decisiva victoria patriota del 24 de junio de 1821 en el Campo de Carabobo, que selló la independencia de Venezuela."
+  },
+  {
+    "name": "Día de la Independencia (Firma del Acta)",
+    "date": "07-05",
+    "type": "Cívico",
+    "description": "Aniversario de la firma del Acta de la Declaración de Independencia de Venezuela el 5 de julio de 1811."
+  },
+  {
+    "name": "Natalicio del Libertador Simón Bolívar",
+    "date": "07-24",
+    "type": "Cívico",
+    "description": "Conmemora el nacimiento de Simón Bolívar en Caracas el 24 de julio de 1783 y el Día de la Armada Nacional."
+  },
+  {
+    "name": "Día de la Resistencia Indígena",
+    "date": "10-12",
+    "type": "Cívico",
+    "description": "Conmemora la resistencia de los pueblos originarios de América frente a la colonización europea."
+  },
+  {
+    "name": "Nochebuena",
+    "date": "12-24",
+    "type": "Religioso",
+    "description": "Víspera de Navidad, celebrada con cenas familiares tradicionales (hallacas, pan de jamón, pernil y dulce de lechosa)."
+  },
+  {
+    "name": "Navidad",
+    "date": "12-25",
+    "type": "Religioso",
+    "description": "Celebración del nacimiento del Niño Jesús en todo el país."
+  },
+  {
+    "name": "Fin de Año",
+    "date": "12-31",
+    "type": "Nacional",
+    "description": "Despedida del año viejo y celebración de la llegada del nuevo año."
+  }
+]

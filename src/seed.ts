@@ -152,6 +152,139 @@ async function main() {
     })),
   });
 
+  // 10. País (Venezuela)
+  const country = JSON.parse(fs.readFileSync(path.join(dataDir, 'country.json'), 'utf-8'));
+  console.log('Upserting country info (Venezuela)...');
+  await prisma.country.upsert({
+    where: { name: country.name },
+    update: {
+      official_name: country.official_name,
+      description: country.description,
+      capital: country.capital,
+      surface: country.surface,
+      population: country.population,
+      languages: JSON.stringify(country.languages),
+      time_zone: country.time_zone,
+      currency: country.currency,
+      currency_code: country.currency_code,
+      currency_symbol: country.currency_symbol,
+      iso_code: country.iso_code,
+      internet_domain: country.internet_domain,
+      phone_prefix: country.phone_prefix,
+      radio_prefix: country.radio_prefix,
+      aircraft_prefix: country.aircraft_prefix,
+      sub_region: country.sub_region,
+      region: country.region,
+      borders: JSON.stringify(country.borders),
+      flags: JSON.stringify(country.flags),
+      national_flower: country.national_flower,
+      national_tree: country.national_tree,
+      national_bird: country.national_bird,
+      national_anthem: country.national_anthem,
+    },
+    create: {
+      name: country.name,
+      official_name: country.official_name,
+      description: country.description,
+      capital: country.capital,
+      surface: country.surface,
+      population: country.population,
+      languages: JSON.stringify(country.languages),
+      time_zone: country.time_zone,
+      currency: country.currency,
+      currency_code: country.currency_code,
+      currency_symbol: country.currency_symbol,
+      iso_code: country.iso_code,
+      internet_domain: country.internet_domain,
+      phone_prefix: country.phone_prefix,
+      radio_prefix: country.radio_prefix,
+      aircraft_prefix: country.aircraft_prefix,
+      sub_region: country.sub_region,
+      region: country.region,
+      borders: JSON.stringify(country.borders),
+      flags: JSON.stringify(country.flags),
+      national_flower: country.national_flower,
+      national_tree: country.national_tree,
+      national_bird: country.national_bird,
+      national_anthem: country.national_anthem,
+    },
+  });
+
+  // 11. Regiones
+  const regions = JSON.parse(fs.readFileSync(path.join(dataDir, 'regions.json'), 'utf-8'));
+  console.log(`Inserting ${regions.length} regions...`);
+  await prisma.region.deleteMany({});
+  await prisma.region.createMany({
+    data: regions.map((r: any) => ({
+      name: r.name,
+      description: r.description,
+      states_list: JSON.stringify(r.states_list),
+    })),
+  });
+
+  // 12. Aeropuertos
+  const airports = JSON.parse(fs.readFileSync(path.join(dataDir, 'airports.json'), 'utf-8'));
+  console.log(`Inserting ${airports.length} airports...`);
+  await prisma.airport.deleteMany({});
+  await prisma.airport.createMany({
+    data: airports.map((a: any) => ({
+      name: a.name,
+      iata_code: a.iata_code ?? null,
+      icao_code: a.icao_code ?? null,
+      type: a.type ?? null,
+      latitude: a.latitude ?? null,
+      longitude: a.longitude ?? null,
+      state_id: a.state_id ?? null,
+    })),
+  });
+
+  // 13. Presidentes
+  const presidents = JSON.parse(fs.readFileSync(path.join(dataDir, 'presidents.json'), 'utf-8'));
+  console.log(`Inserting ${presidents.length} presidents...`);
+  await prisma.president.deleteMany({});
+  await prisma.president.createMany({
+    data: presidents.map((p: any) => ({
+      name: p.name,
+      last_name: p.last_name ?? null,
+      description: p.description ?? null,
+      start_date: p.start_date ? new Date(p.start_date) : null,
+      end_date: p.end_date ? new Date(p.end_date) : null,
+      period: p.period ?? null,
+      political_party: p.political_party ?? null,
+      image_url: p.image_url ?? null,
+      state_id: p.state_id ?? null,
+    })),
+  });
+
+  // 14. Áreas Naturales / Parques Nacionales
+  const naturalAreas = JSON.parse(fs.readFileSync(path.join(dataDir, 'natural_areas.json'), 'utf-8'));
+  console.log(`Inserting ${naturalAreas.length} natural areas...`);
+  await prisma.naturalArea.deleteMany({});
+  await prisma.naturalArea.createMany({
+    data: naturalAreas.map((n: any) => ({
+      name: n.name,
+      category: n.category,
+      description: n.description,
+      surface_km2: n.surface_km2 ?? null,
+      year_created: n.year_created ?? null,
+      states_list: JSON.stringify(n.states_list),
+      image_url: n.image_url ?? null,
+    })),
+  });
+
+  // 15. Días Feriados
+  const holidays = JSON.parse(fs.readFileSync(path.join(dataDir, 'holidays.json'), 'utf-8'));
+  console.log(`Inserting ${holidays.length} holidays...`);
+  await prisma.holiday.deleteMany({});
+  await prisma.holiday.createMany({
+    data: holidays.map((h: any) => ({
+      name: h.name,
+      date: h.date,
+      type: h.type,
+      description: h.description,
+    })),
+  });
+
   console.log('Seeding finished successfully!');
 }
 

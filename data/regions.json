@@ -1,0 +1,47 @@
+[
+  {
+    "name": "Región Capital",
+    "description": "Centro político, económico y cultural de Venezuela. Abarca el área metropolitana de Caracas, los valles del Tuy, Barlovento y el litoral central.",
+    "states_list": ["Distrito Capital", "Miranda", "Vargas"]
+  },
+  {
+    "name": "Región Central",
+    "description": "Zona de gran dinamismo industrial, agrícola y portuario, ubicada entre la cordillera de la Costa y los llanos centrales, con acceso al mar Caribe.",
+    "states_list": ["Aragua", "Carabobo", "Cojedes"]
+  },
+  {
+    "name": "Región de Los Llanos",
+    "description": "Extensas sabanas tropicales dedicadas principalmente a la ganadería y la agricultura, cuna del joropo, el arpa, el cuatro y las maracas.",
+    "states_list": ["Apure", "Guárico"]
+  },
+  {
+    "name": "Región Centroccidental",
+    "description": "Región de contrastes geográficos que combina zonas áridas y médanos costeros con fértiles valles agrícolas, montañas y gran tradición musical.",
+    "states_list": ["Falcón", "Lara", "Portuguesa", "Yaracuy"]
+  },
+  {
+    "name": "Región Zuliana",
+    "description": "Ubicada al noroeste del país en torno al Lago de Maracaibo, es históricamente el corazón petrolero de Venezuela y cuna de la gaita zuliana.",
+    "states_list": ["Zulia"]
+  },
+  {
+    "name": "Región de Los Andes",
+    "description": "Dominada por la cordillera andina venezolana, alberga las cumbres más altas del país, páramos, lagunas glaciares y pueblos coloniales de clima frío.",
+    "states_list": ["Barinas", "Mérida", "Táchira", "Trujillo"]
+  },
+  {
+    "name": "Región Nororiental",
+    "description": "Famosa por sus parques nacionales costeros, playas paradisíacas, actividad pesquera, petrolera y gasífera, además de su herencia histórica colonial.",
+    "states_list": ["Anzoátegui", "Monagas", "Sucre"]
+  },
+  {
+    "name": "Región Insular",
+    "description": "Conformada por las islas del mar Caribe venezolano, destacándose Margarita, Coche y Cubagua, principal destino turístico de sol y playa del país.",
+    "states_list": ["Nueva Esparta"]
+  },
+  {
+    "name": "Región de Guayana",
+    "description": "La región más extensa y biodiversa del país, asentada sobre el milenario Escudo Guayanés. Alberga tepuyes, el Salto Ángel, el río Orinoco y vastas selvas.",
+    "states_list": ["Amazonas", "Bolívar", "Delta Amacuro"]
+  }
+]

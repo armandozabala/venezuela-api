@@ -110,6 +110,9 @@ model Airport {
   name        String
   iata_code   String?
   icao_code   String?
+  type        String?  // Ej: "Internacional", "Nacional"
+  latitude    Float?
+  longitude   Float?
   
   state_id    Int?
   state       State?   @relation(fields: [state_id], references: [id], onDelete: SetNull)
@@ -118,15 +121,73 @@ model Airport {
 }
 
 model President {
-  id          Int      @id @default(autoincrement())
-  name        String
-  description String?  @db.Text
-  start_date  DateTime?
-  end_date    DateTime?
+  id              Int       @id @default(autoincrement())
+  name            String
+  last_name       String?
+  description     String?   @db.Text
+  start_date      DateTime?
+  end_date        DateTime?
+  period          String?   // Ej: "1830-1835"
+  political_party String?
+  image_url       String?   @db.Text
   
   // Estado donde nació
-  state_id    Int?
-  state       State?   @relation(fields: [state_id], references: [id], onDelete: SetNull)
+  state_id        Int?
+  state           State?    @relation(fields: [state_id], references: [id], onDelete: SetNull)
+}
+
+model Country {
+  id               Int      @id @default(autoincrement())
+  name             String   @unique
+  official_name    String
+  description      String   @db.Text
+  capital          String
+  surface          Float    // km2
+  population       Int
+  languages        String   // JSON array
+  time_zone        String
+  currency         String
+  currency_code    String
+  currency_symbol  String
+  iso_code         String
+  internet_domain  String
+  phone_prefix     String
+  radio_prefix     String
+  aircraft_prefix  String
+  sub_region       String
+  region           String
+  borders          String   // JSON array
+  flags            String   @db.Text // JSON array of URLs
+  national_flower  String
+  national_tree    String
+  national_bird    String
+  national_anthem  String
+}
+
+model Region {
+  id          Int     @id @default(autoincrement())
+  name        String  @unique
+  description String  @db.Text
+  states_list String  @db.Text // JSON array of state names
+}
+
+model NaturalArea {
+  id          Int     @id @default(autoincrement())
+  name        String  @unique
+  category    String  // Ej: "Parque Nacional", "Monumento Natural"
+  description String  @db.Text
+  surface_km2 Float?
+  year_created Int?
+  states_list String  @db.Text // JSON array of state names
+  image_url   String? @db.Text
+}
+
+model Holiday {
+  id          Int     @id @default(autoincrement())
+  name        String
+  date        String  // Ej: "01-01", "07-05", "Variable (Semana Santa)"
+  type        String  // Ej: "Nacional", "Religioso", "Cívico"
+  description String  @db.Text
 }
 
 model LocationImage {

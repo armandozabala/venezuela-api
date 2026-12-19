@@ -7,6 +7,27 @@
     "author_credit": "Wikimedia Commons"
   },
   {
+    "state_id": 1,
+    "state": "Amazonas",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/2da_avenida_mas_importante_de_pto.ayacucho_la_23_de_enero-venezuela.jpg/960px-2da_avenida_mas_importante_de_pto.ayacucho_la_23_de_enero-venezuela.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "description": "Puerto Ayacucho, capital del estado Amazonas",
+    "author_credit": "Wikimedia Commons"
+  },
+  {
+    "state_id": 1,
+    "state": "Amazonas",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Pico_da_Neblina.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "description": "Parque Nacional Serranía La Neblina - Amazonas",
+    "author_credit": "Wikimedia Commons"
+  },
+  {
+    "state_id": 1,
+    "state": "Amazonas",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Pedra_de_Cucu%C3%AD%2C_Amazonas.jpg/960px-Pedra_de_Cucu%C3%AD%2C_Amazonas.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "description": "Monumento Natural Piedra del Cocuy - Amazonas",
+    "author_credit": "Wikimedia Commons"
+  },
+  {
     "state_id": 2,
     "state": "Anzoátegui",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Parque_Nacional_mochima.jpg/960px-Parque_Nacional_mochima.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -23,8 +44,22 @@
   {
     "state_id": 2,
     "state": "Anzoátegui",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Milk_store_1903_Toronto.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "description": "Cerro El Morro y Playas de Lechería - Anzoátegui",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Calle_del_Juncal_Barcelona.jpg/960px-Calle_del_Juncal_Barcelona.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "description": "Catedral de San Cristóbal de Barcelona - Anzoátegui",
+    "author_credit": "Wikimedia Commons"
+  },
+  {
+    "state_id": 2,
+    "state": "Anzoátegui",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Jardin_de_la_Casa_Fuerte.jpg/960px-Jardin_de_la_Casa_Fuerte.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "description": "Ruinas de la Casa Fuerte de Barcelona - Anzoátegui",
+    "author_credit": "Wikimedia Commons"
+  },
+  {
+    "state_id": 2,
+    "state": "Anzoátegui",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Parque_Nacional_Mochima_Puerto_La_cruz%2C_Edo_Anzoategui..JPG/960px-Parque_Nacional_Mochima_Puerto_La_cruz%2C_Edo_Anzoategui..JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "description": "Paseo de la Cruz y el Mar en Puerto La Cruz - Anzoátegui",
     "author_credit": "Wikimedia Commons"
   },
   {
@@ -51,8 +86,15 @@
   {
     "state_id": 3,
     "state": "Apure",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Vista_a%C3%A9rea_de_San_Fernando_de_Apure_%28Apure%29_y_Puerto_Miranda_%28Gu%C3%A1rico%29_y_el_R%C3%ADo_Apure._Venezuela..jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "description": "Puente María Nieves y Paseo Libertador - Apure",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/R%C3%ADo_Apure.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "description": "Río Apure en los llanos venezolanos - Apure",
+    "author_credit": "Wikimedia Commons"
+  },
+  {
+    "state_id": 3,
+    "state": "Apure",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Mapa_LLanosOrientales1.png/960px-Mapa_LLanosOrientales1.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "description": "Paisaje típico de Los Llanos apureños - Apure",
     "author_credit": "Wikimedia Commons"
   },
   {
@@ -84,6 +126,20 @@
     "author_credit": "Wikimedia Commons"
   },
   {
+    "state_id": 4,
+    "state": "Aragua",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Bah%C3%ADa_de_Cata%2C_Costas_de_Aragua.jpg/960px-Bah%C3%ADa_de_Cata%2C_Costas_de_Aragua.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "description": "Bahía de Cata, costa caribeña - Aragua",
+    "author_credit": "Wikimedia Commons"
+  },
+  {
+    "state_id": 4,
+    "state": "Aragua",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Teatro_de_la_Opera_de_Maracay.jpg/960px-Teatro_de_la_Opera_de_Maracay.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "description": "Teatro de la Ópera de Maracay - Aragua",
+    "author_credit": "Wikimedia Commons"
+  },
+  {
     "state_id": 5,
     "state": "Barinas",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/66105935_135650010986753_4207371066932529785_n%281%29.jpg/960px-66105935_135650010986753_4207371066932529785_n%281%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -100,8 +156,15 @@
   {
     "state_id": 5,
     "state": "Barinas",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Venezuela_Barinas_location_map.svg/960px-Venezuela_Barinas_location_map.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "description": "Altamira de Cáceres y Calderas - Barinas",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Catedral_de_Barinas%2C_Venezuela.jpg/960px-Catedral_de_Barinas%2C_Venezuela.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "description": "Catedral de Nuestra Señora del Pilar - Barinas",
+    "author_credit": "Wikimedia Commons"
+  },
+  {
+    "state_id": 5,
+    "state": "Barinas",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Bol%C3%ADvar_usgs.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "description": "Piedemonte andino barinés - Barinas",
     "author_credit": "Wikimedia Commons"
   },
   {
@@ -123,6 +186,20 @@
     "state": "Bolívar",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Ciudad_Bol%C3%ADvar_historical_zone.jpg/960px-Ciudad_Bol%C3%ADvar_historical_zone.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "description": "Casco Histórico de Ciudad Bolívar y Puente Angostura - Bolívar",
+    "author_credit": "Wikimedia Commons"
+  },
+  {
+    "state_id": 6,
+    "state": "Bolívar",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Salto_del_Angel-Canaima-Venezuela07.JPG/960px-Salto_del_Angel-Canaima-Venezuela07.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "description": "Laguna y Parque Nacional Canaima - Bolívar",
+    "author_credit": "Wikimedia Commons"
+  },
+  {
+    "state_id": 6,
+    "state": "Bolívar",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Angostura.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "description": "Puente de Angostura sobre el río Orinoco - Bolívar",
     "author_credit": "Wikimedia Commons"
   },
   {
@@ -154,6 +231,20 @@
     "author_credit": "Wikimedia Commons"
   },
   {
+    "state_id": 7,
+    "state": "Carabobo",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/CatedraldeValencia.JPG/960px-CatedraldeValencia.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "description": "Catedral Basílica de Nuestra Señora del Socorro de Valencia - Carabobo",
+    "author_credit": "Wikimedia Commons"
+  },
+  {
+    "state_id": 7,
+    "state": "Carabobo",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Lake_Valencia%2C_Venezuela.jpg/960px-Lake_Valencia%2C_Venezuela.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "description": "Lago de Valencia (Tacarigua) - Carabobo",
+    "author_credit": "Wikimedia Commons"
+  },
+  {
     "state_id": 8,
     "state": "Cojedes",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Iglesia_San_Juan_Bautista%2C_San_Carlos.jpg/960px-Iglesia_San_Juan_Bautista%2C_San_Carlos.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -175,6 +266,13 @@
     "author_credit": "Wikimedia Commons"
   },
   {
+    "state_id": 8,
+    "state": "Cojedes",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/San_Carlos_Circuit_layout.png/960px-San_Carlos_Circuit_layout.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "description": "Autódromo Internacional de San Carlos - Cojedes",
+    "author_credit": "Wikimedia Commons"
+  },
+  {
     "state_id": 9,
     "state": "Delta Amacuro",
     "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Catedral_Divina_Pastora.jpg",
@@ -191,15 +289,22 @@
   {
     "state_id": 9,
     "state": "Delta Amacuro",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Catedral_Divina_Pastora.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "description": "Catedral de la Divina Pastora - Delta Amacuro",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Map_of_Lower_Orinoco_pub._1897.jpg/960px-Map_of_Lower_Orinoco_pub._1897.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "description": "Caño Manamo y Paseo Malecón Manamo - Delta Amacuro",
     "author_credit": "Wikimedia Commons"
   },
   {
     "state_id": 9,
     "state": "Delta Amacuro",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Map_of_Lower_Orinoco_pub._1897.jpg/960px-Map_of_Lower_Orinoco_pub._1897.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "description": "Caño Manamo y Paseo Malecón Manamo - Delta Amacuro",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/RegionNatural_DeltaOrinoco.png/960px-RegionNatural_DeltaOrinoco.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "description": "Caños y selva del Delta del Orinoco - Delta Amacuro",
+    "author_credit": "Wikimedia Commons"
+  },
+  {
+    "state_id": 9,
+    "state": "Delta Amacuro",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/A_Warao_family_in_their_canoe.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "description": "Palafitos y cultura Warao en el Delta del Orinoco - Delta Amacuro",
     "author_credit": "Wikimedia Commons"
   },
   {
@@ -228,6 +333,20 @@
     "state": "Falcón",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Vista_desde_el_Cabo_San_Roman..jpg/960px-Vista_desde_el_Cabo_San_Roman..jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "description": "Cabo San Román y Adícora - Falcón",
+    "author_credit": "Wikimedia Commons"
+  },
+  {
+    "state_id": 10,
+    "state": "Falcón",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Falc%C3%B3n_%282003%29_10.jpg/960px-Falc%C3%B3n_%282003%29_10.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "description": "Cabo San Román y Península de Paraguaná - Falcón",
+    "author_credit": "Wikimedia Commons"
+  },
+  {
+    "state_id": 10,
+    "state": "Falcón",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Cueva_%282%29.JPG/960px-Cueva_%282%29.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "description": "Parque Nacional Cueva de la Quebrada del Toro - Falcón",
     "author_credit": "Wikimedia Commons"
   },
   {
@@ -280,17 +399,24 @@
     "author_credit": "Wikimedia Commons"
   },
   {
-    "state_id": 13,
-    "state": "Mérida",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Sistema_Teleferico_Mukumbar%C3%AD.jpg/960px-Sistema_Teleferico_Mukumbar%C3%AD.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "description": "Vista representativa del estado Mérida",
+    "state_id": 12,
+    "state": "Lara",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Catedral_Metropolitana_de_Barquisimeto.jpg/960px-Catedral_Metropolitana_de_Barquisimeto.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "description": "Catedral Metropolitana de Barquisimeto - Lara",
+    "author_credit": "Wikimedia Commons"
+  },
+  {
+    "state_id": 12,
+    "state": "Lara",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Flor_de_venezuela_barquisimeto_lara_3.jpg/960px-Flor_de_venezuela_barquisimeto_lara_3.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "description": "Monumento Flor de Venezuela en Barquisimeto - Lara",
     "author_credit": "Wikimedia Commons"
   },
   {
     "state_id": 13,
     "state": "Mérida",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Sistema_Teleferico_Mukumbar%C3%AD.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "description": "Sistema Teleférico Mukumbarí - Mérida",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Sistema_Teleferico_Mukumbar%C3%AD.jpg/960px-Sistema_Teleferico_Mukumbar%C3%AD.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "description": "Vista representativa del estado Mérida",
     "author_credit": "Wikimedia Commons"
   },
   {
@@ -305,6 +431,20 @@
     "state": "Mérida",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Poblacion_de_Mucuchies_Estado_Merida.jpg/960px-Poblacion_de_Mucuchies_Estado_Merida.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "description": "Pueblos del Páramo (Mucuchíes, San Rafael y Apartaderos) - Mérida",
+    "author_credit": "Wikimedia Commons"
+  },
+  {
+    "state_id": 13,
+    "state": "Mérida",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/PicoBolivar2.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "description": "Pico Bolívar, la cumbre más alta de Venezuela - Mérida",
+    "author_credit": "Wikimedia Commons"
+  },
+  {
+    "state_id": 13,
+    "state": "Mérida",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Catedral_Metropolitana_de_M%C3%A9rida.jpg/960px-Catedral_Metropolitana_de_M%C3%A9rida.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "description": "Catedral Metropolitana de Mérida",
     "author_credit": "Wikimedia Commons"
   },
   {
@@ -336,6 +476,20 @@
     "author_credit": "Wikimedia Commons"
   },
   {
+    "state_id": 14,
+    "state": "Miranda",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Dawn_in_Puerto_Encantado.jpg/960px-Dawn_in_Puerto_Encantado.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "description": "Costas y playas de Barlovento e Higuerote - Miranda",
+    "author_credit": "Wikimedia Commons"
+  },
+  {
+    "state_id": 14,
+    "state": "Miranda",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Parque_Nacional_Guatopo_Gu%C3%A1rico.jpg/960px-Parque_Nacional_Guatopo_Gu%C3%A1rico.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "description": "Parque Nacional Guatopo - Miranda",
+    "author_credit": "Wikimedia Commons"
+  },
+  {
     "state_id": 15,
     "state": "Monagas",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Cueva_del_Guacharo.jpg/960px-Cueva_del_Guacharo.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -354,6 +508,13 @@
     "state": "Monagas",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Catedral_Nuestra_Se%C3%B1ora_del_Carmen%2C_Matur%C3%ADn%2C_Venezuela_%283%29.jpg/960px-Catedral_Nuestra_Se%C3%B1ora_del_Carmen%2C_Matur%C3%ADn%2C_Venezuela_%283%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "description": "Catedral Nuestra Señora del Carmen - Monagas",
+    "author_credit": "Wikimedia Commons"
+  },
+  {
+    "state_id": 15,
+    "state": "Monagas",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Plaza_El_Estudiante_de_Maturin.jpg/960px-Plaza_El_Estudiante_de_Maturin.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "description": "Ciudad de Maturín, capital de Monagas",
     "author_credit": "Wikimedia Commons"
   },
   {
@@ -385,6 +546,13 @@
     "author_credit": "Wikimedia Commons"
   },
   {
+    "state_id": 16,
+    "state": "Nueva Esparta",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Bas%C3%ADlica_Menor_de_Nuestra_Se%C3%B1ora_del_Valle%2C_Isla_Margarita.jpg/960px-Bas%C3%ADlica_Menor_de_Nuestra_Se%C3%B1ora_del_Valle%2C_Isla_Margarita.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "description": "Basílica Menor de Nuestra Señora del Valle - Nueva Esparta",
+    "author_credit": "Wikimedia Commons"
+  },
+  {
     "state_id": 17,
     "state": "Portuguesa",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Santuario_a_la_Virgen_de_Coromoto_-_Guanare%2C_Edo_Portuguesa.jpg/960px-Santuario_a_la_Virgen_de_Coromoto_-_Guanare%2C_Edo_Portuguesa.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -394,8 +562,15 @@
   {
     "state_id": 17,
     "state": "Portuguesa",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Venezuela_relief_location_map_%28%2Bclaimed%29.svg/960px-Venezuela_relief_location_map_%28%2Bclaimed%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "description": "Parque Nacional Dinira y Cascada de Chabasquén - Portuguesa",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Acarigua_2010_000.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "description": "Monumento La Espiga en Acarigua-Araure - Portuguesa",
+    "author_credit": "Wikimedia Commons"
+  },
+  {
+    "state_id": 17,
+    "state": "Portuguesa",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Laguna_Los_Cedros_%2811846232765%29.jpg/960px-Laguna_Los_Cedros_%2811846232765%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "description": "Parque Nacional Guaramacal - Portuguesa",
     "author_credit": "Wikimedia Commons"
   },
   {
@@ -420,6 +595,13 @@
     "author_credit": "Wikimedia Commons"
   },
   {
+    "state_id": 18,
+    "state": "Sucre",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Playa_Medina_Peninsula_Paria.jpg/960px-Playa_Medina_Peninsula_Paria.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "description": "Parque Nacional Península de Paria - Sucre",
+    "author_credit": "Wikimedia Commons"
+  },
+  {
     "state_id": 19,
     "state": "Táchira",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/CollageSCB.jpg/960px-CollageSCB.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -441,6 +623,20 @@
     "author_credit": "Wikimedia Commons"
   },
   {
+    "state_id": 19,
+    "state": "Táchira",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Calles_de_San_pedro_del_Rio.JPG/960px-Calles_de_San_pedro_del_Rio.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "description": "Pueblo turístico colonial de San Pedro del Río - Táchira",
+    "author_credit": "Wikimedia Commons"
+  },
+  {
+    "state_id": 19,
+    "state": "Táchira",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Goodbye_sign_when_leaving_Colombia.jpg/960px-Goodbye_sign_when_leaving_Colombia.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "description": "Puente Internacional Simón Bolívar - Táchira",
+    "author_credit": "Wikimedia Commons"
+  },
+  {
     "state_id": 20,
     "state": "Trujillo",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Monumento_Virgen_de_La_Paz_I.jpg/960px-Monumento_Virgen_de_La_Paz_I.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -450,15 +646,15 @@
   {
     "state_id": 20,
     "state": "Trujillo",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Venezuela_adm_location_map_%28%2Bclaimed%29.svg/960px-Venezuela_adm_location_map_%28%2Bclaimed%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "description": "Santuario del Dr. José Gregorio Hernández en Isnotú - Trujillo",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Lapuerta.jpg/960px-Lapuerta.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "description": "Pueblo andino de La Puerta - Trujillo",
     "author_credit": "Wikimedia Commons"
   },
   {
     "state_id": 20,
     "state": "Trujillo",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Venezuela_adm_location_map_%28%2Bclaimed%29.svg/960px-Venezuela_adm_location_map_%28%2Bclaimed%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "description": "Boconó y Monumento Natural Teta de Niquitao - Trujillo",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Plaza_Cristobal_Mendoza.jpg/960px-Plaza_Cristobal_Mendoza.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "description": "Ciudad de Trujillo y Catedral de Nuestra Señora de la Paz - Trujillo",
     "author_credit": "Wikimedia Commons"
   },
   {
@@ -480,6 +676,13 @@
     "state": "Vargas",
     "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Los_Caracas._Estado_Vargas.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "description": "Playas de Los Caracas, Osma y Chuspa - Vargas",
+    "author_credit": "Wikimedia Commons"
+  },
+  {
+    "state_id": 21,
+    "state": "Vargas",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Acceso_principal_de_la_Terminal_Nacional_del_Aeropuerto_Internacional_de_Maiquet%C3%ADa.jpg/960px-Acceso_principal_de_la_Terminal_Nacional_del_Aeropuerto_Internacional_de_Maiquet%C3%ADa.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "description": "Aeropuerto Internacional Simón Bolívar de Maiquetía - La Guaira",
     "author_credit": "Wikimedia Commons"
   },
   {
@@ -550,6 +753,27 @@
     "state": "Distrito Capital",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Pante%C3%B3n_Nacional_de_Caracas_.jpg/960px-Pante%C3%B3n_Nacional_de_Caracas_.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "description": "Plaza Bolívar, Casa Natal del Libertador y Panteón Nacional - Distrito Capital",
+    "author_credit": "Wikimedia Commons"
+  },
+  {
+    "state_id": 24,
+    "state": "Distrito Capital",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/LegislativoCentro.jpg/960px-LegislativoCentro.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "description": "Palacio Federal Legislativo (Capitolio Nacional) en Caracas - Distrito Capital",
+    "author_credit": "Wikimedia Commons"
+  },
+  {
+    "state_id": 24,
+    "state": "Distrito Capital",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/PlazaBolivar2004-8.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "description": "Plaza Bolívar de Caracas - Distrito Capital",
+    "author_credit": "Wikimedia Commons"
+  },
+  {
+    "state_id": 24,
+    "state": "Distrito Capital",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Caracas_Central_Park_2.jpg/960px-Caracas_Central_Park_2.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "description": "Torres de Parque Central y horizonte de Caracas - Distrito Capital",
     "author_credit": "Wikimedia Commons"
   }
 ]

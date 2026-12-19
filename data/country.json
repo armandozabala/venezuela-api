@@ -1,0 +1,29 @@
+{
+  "name": "Venezuela",
+  "official_name": "República Bolivariana de Venezuela",
+  "description": "Venezuela es un país soberano situado en la parte septentrional de América del Sur, constituido por un área continental y por un gran número de islas e islotes en el mar Caribe. Reconocida por su extraordinaria biodiversidad, alberga la caída de agua más alta del mundo (el Salto Ángel), la cordillera de los Andes, los llanos, la selva amazónica y una extensa costa caribeña.",
+  "capital": "Caracas",
+  "surface": 916445,
+  "population": 28838499,
+  "languages": ["Español", "Lenguas indígenas oficiales (Wayuunaiki, Warao, Pemón, Yanomami, entre otras)"],
+  "time_zone": "UTC-04:00 (VET - Hora Legal de Venezuela)",
+  "currency": "Bolívar",
+  "currency_code": "VES",
+  "currency_symbol": "Bs.",
+  "iso_code": "VE",
+  "internet_domain": ".ve",
+  "phone_prefix": "+58",
+  "radio_prefix": "YV",
+  "aircraft_prefix": "YV",
+  "sub_region": "América del Sur",
+  "region": "América",
+  "borders": ["Colombia", "Brasil", "Guyana"],
+  "flags": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Flag_of_Venezuela.svg/960px-Flag_of_Venezuela.svg.png",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Coat_of_arms_of_Venezuela.svg/640px-Coat_of_arms_of_Venezuela.svg.png"
+  ],
+  "national_flower": "Orquídea (Cattleya mossiae - Flor de Mayo)",
+  "national_tree": "Araguaney (Handroanthus chrysanthus)",
+  "national_bird": "Turpial venezolano (Icterus icterus)",
+  "national_anthem": "Gloria al Bravo Pueblo"
+}

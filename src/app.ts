@@ -49,7 +49,9 @@ app.get('/api/states/:id', async (request, reply) => {
       municipalities: true,
       tourist_attractions: true,
       typical_dishes: true,
-      traditions: true
+      traditions: true,
+      airports: true,
+      presidents: true
     }
   });
   if (!state) return reply.status(404).send({ error: 'Estado no encontrado' });
@@ -133,6 +135,96 @@ app.get('/api/search', async (request, reply) => {
   ]);
 
   return { states, cities, attractions, dishes, traditions };
+});
+
+// Información general de Venezuela
+app.get('/api/country', async (request, reply) => {
+  const country = await prisma.country.findFirst();
+  if (!country) return reply.status(404).send({ error: 'Información del país no encontrada' });
+  return {
+    ...country,
+    languages: JSON.parse(country.languages),
+    borders: JSON.parse(country.borders),
+    flags: JSON.parse(country.flags)
+  };
+});
+
+// Regiones de Venezuela
+app.get('/api/regions', async () => {
+  const regions = await prisma.region.findMany();
+  return regions.map((r) => ({ ...r, states_list: JSON.parse(r.states_list) }));
+});
+
+app.get('/api/regions/:id', async (request, reply) => {
+  const { id } = request.params as { id: string };
+  const region = await prisma.region.findUnique({ where: { id: parseInt(id) } });
+  if (!region) return reply.status(404).send({ error: 'Región no encontrada' });
+  return { ...region, states_list: JSON.parse(region.states_list) };
+});
+
+// Aeropuertos
+app.get('/api/airports', async (request) => {
+  const { state_id, type } = request.query as { state_id?: string; type?: string };
+  return prisma.airport.findMany({
+    where: {
+      ...(state_id ? { state_id: parseInt(state_id) } : {}),
+      ...(type ? { type } : {})
+    },
+    include: { state: { select: { id: true, name: true, capital: true } } }
+  });
+});
+
+app.get('/api/airports/:id', async (request, reply) => {
+  const { id } = request.params as { id: string };
+  const airport = await prisma.airport.findUnique({
+    where: { id: parseInt(id) },
+    include: { state: { select: { id: true, name: true, capital: true } } }
+  });
+  if (!airport) return reply.status(404).send({ error: 'Aeropuerto no encontrado' });
+  return airport;
+});
+
+// Presidentes
+app.get('/api/presidents', async (request) => {
+  const { state_id } = request.query as { state_id?: string };
+  return prisma.president.findMany({
+    where: state_id ? { state_id: parseInt(state_id) } : undefined,
+    include: { state: { select: { id: true, name: true } } }
+  });
+});
+
+app.get('/api/presidents/:id', async (request, reply) => {
+  const { id } = request.params as { id: string };
+  const president = await prisma.president.findUnique({
+    where: { id: parseInt(id) },
+    include: { state: { select: { id: true, name: true } } }
+  });
+  if (!president) return reply.status(404).send({ error: 'Presidente no encontrado' });
+  return president;
+});
+
+// Áreas Naturales / Parques Nacionales
+app.get('/api/natural-areas', async (request) => {
+  const { category } = request.query as { category?: string };
+  const areas = await prisma.naturalArea.findMany({
+    where: category ? { category } : undefined
+  });
+  return areas.map((a) => ({ ...a, states_list: JSON.parse(a.states_list) }));
+});
+
+app.get('/api/natural-areas/:id', async (request, reply) => {
+  const { id } = request.params as { id: string };
+  const area = await prisma.naturalArea.findUnique({ where: { id: parseInt(id) } });
+  if (!area) return reply.status(404).send({ error: 'Área natural no encontrada' });
+  return { ...area, states_list: JSON.parse(area.states_list) };
+});
+
+// Días Feriados Nacionales
+app.get('/api/holidays', async (request) => {
+  const { type } = request.query as { type?: string };
+  return prisma.holiday.findMany({
+    where: type ? { type } : undefined
+  });
 });
 
 export default app;
