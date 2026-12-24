@@ -207,3 +207,8 @@ model LocationImage {
   state          State?  @relation(fields: [state_id], references: [id], onDelete: SetNull)
   city           City?   @relation(fields: [city_id], references: [id], onDelete: SetNull)
 }
+
+model SiteStat {
+  id    String @id
+  count Int    @default(0)
+}

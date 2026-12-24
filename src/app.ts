@@ -227,4 +227,14 @@ app.get('/api/holidays', async (request) => {
   });
 });
 
+// Contador de visitas del sitio
+app.get('/api/visits', async () => {
+  const stat = await prisma.siteStat.upsert({
+    where: { id: 'home' },
+    update: { count: { increment: 1 } },
+    create: { id: 'home', count: 1 }
+  });
+  return { visits: stat.count };
+});
+
 export default app;

@@ -1434,6 +1434,7 @@ response = requests.<span class="fn">get</span>(
 
   <footer>
     <p>Hecho para Venezuela &mdash; Fastify + Prisma + PostgreSQL (Supabase) &mdash; <a href="https://github.com/armandozabala/venezuela_api" target="_blank" rel="noreferrer">GitHub</a></p>
+    <p id="site-visits" style="margin-top:6px;font-size:11px;color:var(--dim);opacity:0.8;"></p>
   </footer>
 
   <script>
@@ -2131,6 +2132,20 @@ response = requests.<span class="fn">get</span>(
       }
     }
 
+    async function trackVisit() {
+      const el = document.getElementById('site-visits');
+      if (!el) return;
+      try {
+        const res = await fetch(BASE_URL + '/api/visits');
+        if (!res.ok) return;
+        const data = await res.json();
+        if (typeof data.visits === 'number') {
+          const n = data.visits.toLocaleString('es-VE');
+          el.textContent = `👁️ ${n} ${data.visits === 1 ? 'visita' : 'visitas'}`;
+        }
+      } catch {}
+    }
+
     async function initDemoClient() {
       try {
         const res = await fetch(`${BASE_URL}/api/states`);
@@ -2177,6 +2192,7 @@ response = requests.<span class="fn">get</span>(
 
       renderEndpoints();
       checkHealth();
+      trackVisit();
       initDemoClient();
     });
   </script>
