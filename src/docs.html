@@ -654,6 +654,60 @@
     .fn  { color: #d2a8ff; }
     .cm  { color: #6e7b8f; }
 
+    /* ── VENEZUELA SILHOUETTE LOADER ── */
+    .vzla-loader {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      padding: 40px 20px;
+      color: var(--muted);
+      font-size: 0.85rem;
+      text-align: center;
+    }
+    .vzla-loader svg {
+      width: 128px;
+      height: auto;
+      filter: drop-shadow(0 6px 14px rgba(37, 99, 235, 0.14));
+    }
+    .vzla-map-fill {
+      animation: vzlaPulse 1.6s ease-in-out infinite;
+    }
+    .vzla-map-stroke {
+      fill: none;
+      stroke: #2563eb;
+      stroke-width: 2.6;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      stroke-dasharray: 520;
+      stroke-dashoffset: 520;
+      animation: vzlaDraw 1.8s ease-in-out infinite;
+    }
+    .vzla-loader-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 500;
+      color: var(--muted);
+    }
+    .vzla-loader-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--cobalt);
+      animation: vzlaPulse 1s ease-in-out infinite;
+    }
+    @keyframes vzlaDraw {
+      0%   { stroke-dashoffset: 520; opacity: 0.5; }
+      50%  { stroke-dashoffset: 0; opacity: 1; }
+      100% { stroke-dashoffset: -520; opacity: 0.5; }
+    }
+    @keyframes vzlaPulse {
+      0%, 100% { opacity: 0.35; transform: scale(0.98); }
+      50%      { opacity: 0.9; transform: scale(1.02); }
+    }
+
     /* ── PLAYGROUND ── */
     .geo-map-wrap {
       margin: 12px 0;
@@ -1734,11 +1788,31 @@ response = requests.<span class="fn">get</span>(
       setTimeout(() => map.invalidateSize(), 150);
     }
 
+    function vzlaLoaderHtml(label = 'Cargando datos de Venezuela...') {
+      const d = 'M 42 54 L 54 34 L 74 22 L 88 26 L 96 18 L 112 24 L 124 30 L 148 34 L 166 32 L 182 40 L 194 56 L 188 74 L 198 88 L 188 102 L 170 112 L 166 130 L 154 142 L 138 140 L 128 158 L 116 172 L 102 164 L 96 146 L 86 134 L 84 114 L 72 104 L 52 102 L 36 92 L 26 78 L 32 64 Z';
+      return `
+        <div class="vzla-loader" role="status" aria-live="polite">
+          <svg viewBox="0 0 220 190" aria-hidden="true">
+            <defs>
+              <linearGradient id="vzlaGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#facc15" stop-opacity="0.75" />
+                <stop offset="50%" stop-color="#2563eb" stop-opacity="0.7" />
+                <stop offset="100%" stop-color="#dc2626" stop-opacity="0.75" />
+              </linearGradient>
+            </defs>
+            <path class="vzla-map-fill" d="${d}" fill="url(#vzlaGrad)" />
+            <path class="vzla-map-stroke" d="${d}" />
+          </svg>
+          <span class="vzla-loader-label"><span class="vzla-loader-dot"></span>${label}</span>
+        </div>
+      `;
+    }
+
     async function fetchAndRender(url, targetEl, btnEl) {
       const prevText = btnEl.textContent;
       btnEl.disabled = true;
       btnEl.textContent = '⏳ Consultando...';
-      targetEl.innerHTML = '<div class="placeholder-msg">Ejecutando petición...</div>';
+      targetEl.innerHTML = vzlaLoaderHtml('Consultando API de Venezuela...');
 
       const start = performance.now();
       try {
@@ -1912,7 +1986,7 @@ response = requests.<span class="fn">get</span>(
       demoSelectedId = id;
       renderDemoList(document.getElementById('demo-search').value);
       const pane = document.getElementById('demo-detail');
-      pane.innerHTML = '<div class="placeholder-msg">Consultando <code>/api/states/' + id + '</code>...</div>';
+      pane.innerHTML = vzlaLoaderHtml(`Cargando estado <code>/api/states/${id}</code>...`);
 
       try {
         const res = await fetch(`${BASE_URL}/api/states/${id}`);
