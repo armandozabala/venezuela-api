@@ -677,12 +677,12 @@
     .vzla-map-stroke {
       fill: none;
       stroke: #2563eb;
-      stroke-width: 2.6;
+      stroke-width: 2.2;
       stroke-linecap: round;
       stroke-linejoin: round;
-      stroke-dasharray: 520;
-      stroke-dashoffset: 520;
-      animation: vzlaDraw 1.8s ease-in-out infinite;
+      stroke-dasharray: 920;
+      stroke-dashoffset: 920;
+      animation: vzlaDraw 2.1s ease-in-out infinite;
     }
     .vzla-loader-label {
       display: inline-flex;
@@ -699,9 +699,9 @@
       animation: vzlaPulse 1s ease-in-out infinite;
     }
     @keyframes vzlaDraw {
-      0%   { stroke-dashoffset: 520; opacity: 0.5; }
+      0%   { stroke-dashoffset: 920; opacity: 0.5; }
       50%  { stroke-dashoffset: 0; opacity: 1; }
-      100% { stroke-dashoffset: -520; opacity: 0.5; }
+      100% { stroke-dashoffset: -920; opacity: 0.5; }
     }
     @keyframes vzlaPulse {
       0%, 100% { opacity: 0.35; transform: scale(0.98); }
@@ -1789,10 +1789,10 @@ response = requests.<span class="fn">get</span>(
     }
 
     function vzlaLoaderHtml(label = 'Cargando datos de Venezuela...') {
-      const d = 'M 42 54 L 54 34 L 74 22 L 88 26 L 96 18 L 112 24 L 124 30 L 148 34 L 166 32 L 182 40 L 194 56 L 188 74 L 198 88 L 188 102 L 170 112 L 166 130 L 154 142 L 138 140 L 128 158 L 116 172 L 102 164 L 96 146 L 86 134 L 84 114 L 72 104 L 52 102 L 36 92 L 26 78 L 32 64 Z';
+      const d = 'M 52 8 L 58 18 L 64 17 L 71 20 L 77 31 L 101 28 L 107 34 L 119 36 L 128 30 L 132 31 L 132 28 L 127 28 L 156 27 L 145 28 L 144 30 L 151 38 L 153 36 L 157 39 L 162 38 L 171 44 L 166 47 L 170 49 L 166 50 L 165 54 L 167 56 L 180 54 L 184 57 L 188 56 L 191 58 L 202 71 L 200 80 L 201 89 L 197 101 L 203 109 L 202 114 L 206 123 L 205 127 L 207 132 L 200 154 L 186 145 L 182 131 L 184 126 L 183 121 L 188 116 L 186 110 L 180 108 L 182 101 L 179 98 L 175 99 L 173 103 L 162 110 L 146 113 L 145 119 L 139 114 L 130 115 L 128 112 L 120 110 L 119 112 L 127 120 L 127 126 L 130 130 L 129 134 L 133 136 L 138 135 L 138 137 L 130 140 L 129 145 L 119 149 L 111 157 L 110 153 L 100 156 L 94 151 L 90 136 L 81 129 L 88 123 L 80 107 L 81 97 L 84 94 L 86 86 L 83 84 L 59 86 L 51 75 L 45 73 L 39 75 L 26 74 L 25 71 L 21 69 L 22 58 L 17 48 L 13 45 L 8 47 L 13 39 L 16 27 L 27 15 L 35 12 L 27 16 L 32 27 L 41 21 L 52 17 L 55 18 L 55 14 L 50 15 L 49 11 L 51 9 Z';
       return `
         <div class="vzla-loader" role="status" aria-live="polite">
-          <svg viewBox="0 0 220 190" aria-hidden="true">
+          <svg viewBox="0 0 215 165" aria-hidden="true">
             <defs>
               <linearGradient id="vzlaGrad" x1="0%" y1="0%" x2="0%" y2="100%">
                 <stop offset="0%" stop-color="#facc15" stop-opacity="0.75" />
