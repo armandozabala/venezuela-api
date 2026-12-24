@@ -8,6 +8,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -653,6 +655,32 @@
     .cm  { color: #6e7b8f; }
 
     /* ── PLAYGROUND ── */
+    .geo-map-wrap {
+      margin: 12px 0;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      background: var(--bg-elevated);
+    }
+    .geo-map-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 8px 12px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--muted);
+      background: var(--bg);
+      border-bottom: 1px solid var(--border);
+    }
+    .geo-map {
+      width: 100%;
+      height: 280px;
+      z-index: 1;
+    }
+    .geo-map.demo-map {
+      height: 260px;
+    }
     .playground-shell {
       background: #ffffff;
       border: 1px solid var(--border-strong);
@@ -804,13 +832,13 @@
     }
     .demo-app {
       display: grid;
-      grid-template-columns: 1.15fr 0.85fr;
-      min-height: 460px;
-      max-height: 520px;
+      grid-template-columns: 340px 1fr;
+      min-height: 620px;
+      max-height: 760px;
     }
     .device-frame.mobile .demo-app {
       grid-template-columns: 1fr;
-      max-height: 600px;
+      max-height: 760px;
     }
     .demo-list-pane {
       padding: 16px;
@@ -858,8 +886,8 @@
     .demo-search:focus { border-color: var(--cobalt); }
     .demo-cards {
       display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 10px;
+      grid-template-columns: 1fr;
+      gap: 8px;
       overflow-y: auto;
       padding-right: 4px;
     }
@@ -894,34 +922,31 @@
     .demo-state-cap  { font-size: 0.74rem; color: var(--muted); }
 
     .demo-detail-pane {
-      padding: 18px;
+      padding: 22px 24px;
       overflow-y: auto;
       background: #f8fafc;
     }
     .demo-detail-hero {
       display: flex;
       align-items: center;
-      gap: 12px;
-      margin-bottom: 14px;
+      gap: 14px;
+      margin-bottom: 16px;
     }
     .demo-detail-flag {
-      width: 56px;
-      height: 38px;
-      border-radius: 7px;
+      width: 68px;
+      height: 46px;
+      border-radius: 8px;
       object-fit: cover;
       border: 1px solid var(--border-strong);
       background: #e2e8f0;
     }
-    .demo-detail-title { font-size: 1.15rem; font-weight: 700; line-height: 1.2; }
-    .demo-detail-sub   { font-size: 0.8rem; color: var(--muted); }
+    .demo-detail-title { font-size: 1.3rem; font-weight: 700; line-height: 1.2; }
+    .demo-detail-sub   { font-size: 0.84rem; color: var(--muted); }
     .demo-detail-desc  {
-      font-size: 0.82rem;
+      font-size: 0.86rem;
+      line-height: 1.55;
       color: var(--muted);
-      margin-bottom: 14px;
-      display: -webkit-box;
-      -webkit-line-clamp: 3;
-      -webkit-box-orient: vertical;
-      overflow: hidden;
+      margin-bottom: 16px;
     }
     .demo-metrics {
       display: grid;
@@ -1265,6 +1290,35 @@ response = requests.<span class="fn">get</span>(
       </div>
     </section>
 
+    <!-- CASOS DE USO REALES -->
+    <section id="use-cases">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">Casos de Uso Reales</h2>
+          <p class="section-subtitle">Qué puedes construir hoy mismo combinando esta API con mapas, formularios y apps móviles.</p>
+        </div>
+      </div>
+
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-bottom:28px">
+        <div class="ep-card" style="padding:16px">
+          <div style="font-weight:700;margin-bottom:6px">🗺️ Mapas Turísticos (Leaflet / Mapbox)</div>
+          <p style="font-size:13px;color:var(--muted);line-height:1.5">Pinta los 24 estados, 79 atractivos turísticos, 18 parques nacionales y 23 aeropuertos usando sus coordenadas <code>latitude</code> y <code>longitude</code>.</p>
+        </div>
+        <div class="ep-card" style="padding:16px">
+          <div style="font-weight:700;margin-bottom:6px">🛒 Checkout & Envíos (E-commerce)</div>
+          <p style="font-size:13px;color:var(--muted);line-height:1.5">Selectores en cascada Estado → Municipio → Parroquia / Ciudad para formularios de envío, facturación y cobertura de delivery.</p>
+        </div>
+        <div class="ep-card" style="padding:16px">
+          <div style="font-weight:700;margin-bottom:6px">✈️ Guías de Viaje y Rutas</div>
+          <p style="font-size:13px;color:var(--muted);line-height:1.5">Encuentra el aeropuerto más cercano a un destino turístico, clima por estado, gastronomía típica y festividades por temporada.</p>
+        </div>
+        <div class="ep-card" style="padding:16px">
+          <div style="font-weight:700;margin-bottom:6px">🎓 Apps Educativas y Trivia</div>
+          <p style="font-size:13px;color:var(--muted);line-height:1.5">Quizzes de capitales, presidentes históricos, áreas naturales protegidas, símbolos patrios y días feriados nacionales.</p>
+        </div>
+      </div>
+    </section>
+
     <!-- PLAYGROUND -->
     <section id="playground">
       <div class="section-head">
@@ -1310,7 +1364,7 @@ response = requests.<span class="fn">get</span>(
   </main>
 
   <footer>
-    <p>Hecho para Venezuela &mdash; Fastify + Prisma + MySQL &mdash; <a href="https://github.com/armandozabala/venezuela_api" target="_blank" rel="noreferrer">GitHub</a></p>
+    <p>Hecho para Venezuela &mdash; Fastify + Prisma + PostgreSQL (Supabase) &mdash; <a href="https://github.com/armandozabala/venezuela_api" target="_blank" rel="noreferrer">GitHub</a></p>
   </footer>
 
   <script>
@@ -1607,6 +1661,64 @@ response = requests.<span class="fn">get</span>(
         });
     }
 
+    function extractGeoPoints(data) {
+      const points = [];
+      const addPoint = (item, kind) => {
+        if (!item || typeof item !== 'object') return;
+        const lat = Number(item.latitude);
+        const lng = Number(item.longitude);
+        if (Number.isFinite(lat) && Number.isFinite(lng) && item.latitude !== null && item.longitude !== null) {
+          const title = item.name || item.capital || 'Ubicación';
+          const subtitle = item.capital
+            ? `Capital: ${item.capital}`
+            : (item.iata_code ? `✈️ Aeropuerto (${item.iata_code})` : (item.category ? `📍 ${item.category}${item.location ? ' · ' + item.location : ''}` : (kind || '')));
+          points.push({ lat, lng, title, subtitle });
+        }
+      };
+
+      if (Array.isArray(data)) {
+        data.forEach(item => addPoint(item));
+      } else if (data && typeof data === 'object') {
+        addPoint(data);
+        if (Array.isArray(data.tourist_attractions)) {
+          data.tourist_attractions.forEach(a => addPoint(a, a.category || 'Atractivo turístico'));
+        }
+        if (Array.isArray(data.airports)) {
+          data.airports.forEach(a => addPoint(a, 'Aeropuerto'));
+        }
+        if (Array.isArray(data.states)) {
+          data.states.forEach(s => addPoint(s, 'Estado'));
+        }
+      }
+      return points;
+    }
+
+    function renderLeafletMap(containerId, points) {
+      if (typeof L === 'undefined' || !points.length) return;
+      const el = document.getElementById(containerId);
+      if (!el) return;
+
+      const map = L.map(el, { scrollWheelZoom: false });
+      L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+        maxZoom: 18,
+        attribution: '&copy; OpenStreetMap contributors'
+      }).addTo(map);
+
+      const markers = points.map(p => {
+        const popup = `<strong>${p.title}</strong>${p.subtitle ? `<br><span style="color:#475569;font-size:12px">${p.subtitle}</span>` : ''}<br><code style="font-size:11px">${p.lat.toFixed(4)}, ${p.lng.toFixed(4)}</code>`;
+        return L.marker([p.lat, p.lng]).addTo(map).bindPopup(popup);
+      });
+
+      if (markers.length === 1) {
+        map.setView([points[0].lat, points[0].lng], 7);
+        markers[0].openPopup();
+      } else {
+        const group = L.featureGroup(markers);
+        map.fitBounds(group.getBounds().pad(0.15));
+      }
+      setTimeout(() => map.invalidateSize(), 150);
+    }
+
     async function fetchAndRender(url, targetEl, btnEl) {
       const prevText = btnEl.textContent;
       btnEl.disabled = true;
@@ -1619,14 +1731,28 @@ response = requests.<span class="fn">get</span>(
         const ms = Math.round(performance.now() - start);
         const text = await res.text();
         const kb = (new Blob([text]).size / 1024).toFixed(1);
+        let parsed = null;
         let formatted = text;
         try {
-          formatted = JSON.stringify(JSON.parse(text), null, 2);
+          parsed = JSON.parse(text);
+          formatted = JSON.stringify(parsed, null, 2);
         } catch {}
 
         const statusClass = res.ok ? 'status-ok' : 'status-err';
         const copyId = 'json-' + Math.random().toString(36).slice(2, 8);
         window[copyId] = formatted;
+
+        const geoPoints = res.ok ? extractGeoPoints(parsed) : [];
+        const mapId = geoPoints.length ? ('map-' + Math.random().toString(36).slice(2, 8)) : null;
+        const mapHtml = mapId ? `
+          <div class="geo-map-wrap">
+            <div class="geo-map-header">
+              <span>🗺️ Mapa interactivo (OpenStreetMap + Leaflet)</span>
+              <span>${geoPoints.length} ${geoPoints.length === 1 ? 'ubicación' : 'ubicaciones'}</span>
+            </div>
+            <div id="${mapId}" class="geo-map"></div>
+          </div>
+        ` : '';
 
         targetEl.innerHTML = `
           <div class="resp-meta">
@@ -1637,8 +1763,13 @@ response = requests.<span class="fn">get</span>(
             </div>
             <button class="btn btn-ghost btn-sm" onclick="copyText(window['${copyId}'], this)">Copiar JSON</button>
           </div>
+          ${mapHtml}
           <pre>${syntaxHighlight(formatted)}</pre>
         `;
+
+        if (mapId) {
+          renderLeafletMap(mapId, geoPoints);
+        }
       } catch (err) {
         const ms = Math.round(performance.now() - start);
         targetEl.innerHTML = `
@@ -1810,6 +1941,15 @@ response = requests.<span class="fn">get</span>(
             </div>
             ${s.climate ? `<div class="demo-info-box"><strong>🌦️ Clima:</strong> ${s.climate}</div>` : ''}
             ${s.economy ? `<div class="demo-info-box"><strong>💼 Economía:</strong> ${s.economy}</div>` : ''}
+            ${(s.latitude != null && s.longitude != null) ? `
+              <div class="geo-map-wrap">
+                <div class="geo-map-header">
+                  <span>🗺️ Ubicación en el mapa</span>
+                  <span>${Number(s.latitude).toFixed(4)}, ${Number(s.longitude).toFixed(4)}</span>
+                </div>
+                <div id="demo-state-map" class="geo-map demo-map"></div>
+              </div>
+            ` : ''}
             <div class="ep-panel-title" style="margin-top:12px">Ciudades principales (${s.cities ? s.cities.length : 0})</div>
             <div class="demo-chips">
               ${cities.map(c => `<span class="demo-chip">${c.name}</span>`).join('') || '<span class="meta-dim">Sin ciudades</span>'}
@@ -1892,6 +2032,11 @@ response = requests.<span class="fn">get</span>(
             </div>
           </div>
         `;
+
+        const demoGeoPoints = extractGeoPoints(s);
+        if (demoGeoPoints.length) {
+          renderLeafletMap('demo-state-map', demoGeoPoints);
+        }
       } catch (err) {
         pane.innerHTML = '<div class="placeholder-msg">No se pudo cargar el detalle del estado.</div>';
       }

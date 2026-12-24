@@ -76,6 +76,8 @@ model TouristAttraction {
   description String?  @db.Text
   category    String?  // Ej: Parque Nacional, Playa, Monumento, Cultural
   location    String?  // Ubicación específica dentro del estado
+  latitude    Float?   // Latitud geográfica
+  longitude   Float?   // Longitud geográfica
   images      String?  @db.Text // JSON list of URLs or single URL
   
   state_id    Int?
@@ -178,6 +180,8 @@ model NaturalArea {
   description String  @db.Text
   surface_km2 Float?
   year_created Int?
+  latitude    Float?  // Latitud geográfica
+  longitude   Float?  // Longitud geográfica
   states_list String  @db.Text // JSON array of state names
   image_url   String? @db.Text
 }

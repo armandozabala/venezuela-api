@@ -5,7 +5,9 @@
     "description": "Tepuy sagrado para la etnia piaroa, conocido como el 'Árbol de la Vida'. Se eleva más de 1.200 metros sobre la selva y posee cuevas de cuarcita únicas en el mundo.",
     "category": "Monumento Natural",
     "location": "Municipio Autana",
-    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/CerroAutanaNorthExposure.jpg/960px-CerroAutanaNorthExposure.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]"
+    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/CerroAutanaNorthExposure.jpg/960px-CerroAutanaNorthExposure.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]",
+    "latitude": 4.8558,
+    "longitude": -67.4503
   },
   {
     "state_id": 1,
@@ -13,7 +15,9 @@
     "description": "Laja de piedra natural por donde descienden las aguas cristalinas del río Coromoto, formando un tobogán natural rodeado de selva tropical.",
     "category": "Balneario Natural",
     "location": "Cerca de Puerto Ayacucho",
-    "images": null
+    "images": null,
+    "latitude": 5.3894,
+    "longitude": -67.6164
   },
   {
     "state_id": 1,
@@ -21,7 +25,9 @@
     "description": "Impresionante formación granítica con forma de tortuga que alberga petroglifos y pinturas rupestres indígenas milenarias.",
     "category": "Monumento Natural",
     "location": "Municipio Atures",
-    "images": null
+    "images": null,
+    "latitude": 5.5667,
+    "longitude": -67.6167
   },
   {
     "state_id": 1,
@@ -29,7 +35,9 @@
     "description": "El parque nacional más grande de Venezuela, donde nace el río Orinoco y habitan comunidades yanomami en selva virgen.",
     "category": "Parque Nacional",
     "location": "Sur del estado Amazonas",
-    "images": null
+    "images": null,
+    "latitude": 2.5,
+    "longitude": -64.5
   },
   {
     "state_id": 2,
@@ -37,7 +45,9 @@
     "description": "Conjunto de islas, bahías y arrecifes coralinos ideales para paseos en lancha, buceo y disfrute de playas como Playa El Faro y Las Chimanas.",
     "category": "Parque Nacional",
     "location": "Costa norte entre Puerto La Cruz y Cumaná",
-    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Parque_Nacional_mochima.jpg/960px-Parque_Nacional_mochima.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]"
+    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Parque_Nacional_mochima.jpg/960px-Parque_Nacional_mochima.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]",
+    "latitude": 10.3547,
+    "longitude": -64.3642
   },
   {
     "state_id": 2,
@@ -45,7 +55,9 @@
     "description": "Alberga la Catedral de San Cristóbal, la Casa Fuerte (monumento de la independencia) y el Museo de Anzoátegui.",
     "category": "Patrimonio Histórico",
     "location": "Barcelona",
-    "images": "[\"https://upload.wikimedia.org/wikipedia/commons/1/1d/Catedral_Barcelona_Anzo%C3%A1tegui_Venezuela.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled\"]"
+    "images": "[\"https://upload.wikimedia.org/wikipedia/commons/1/1d/Catedral_Barcelona_Anzo%C3%A1tegui_Venezuela.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled\"]",
+    "latitude": 10.1362,
+    "longitude": -64.6862
   },
   {
     "state_id": 2,
@@ -53,7 +65,9 @@
     "description": "Mirador costero con vistas panorámicas a la bahía, rodeado de playas urbanas, canales navegables y el Fortín de la Magdalena.",
     "category": "Turístico / Costero",
     "location": "Municipio Diego Bautista Urbaneja",
-    "images": "[\"https://upload.wikimedia.org/wikipedia/commons/c/c7/Milk_store_1903_Toronto.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled\"]"
+    "images": "[\"https://upload.wikimedia.org/wikipedia/commons/c/c7/Milk_store_1903_Toronto.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled\"]",
+    "latitude": 10.2008,
+    "longitude": -64.7022
   },
   {
     "state_id": 3,
@@ -61,7 +75,9 @@
     "description": "Extensas sabanas, ríos de aguas claras, galeras rocosas y los sorprendentes Médanos de la Soledad en pleno llano.",
     "category": "Parque Nacional",
     "location": "Municipios Achaguas y Pedro Camejo",
-    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Parque_Nacional_Santos_Luzardo.JPG/960px-Parque_Nacional_Santos_Luzardo.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]"
+    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Parque_Nacional_Santos_Luzardo.JPG/960px-Parque_Nacional_Santos_Luzardo.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]",
+    "latitude": 6.75,
+    "longitude": -67.6667
   },
   {
     "state_id": 3,
@@ -69,7 +85,9 @@
     "description": "Famoso refugio de vida silvestre donde se observan caimanes del Orinoco, anacondas, chigüires, osos hormigueros y garzas en libertad.",
     "category": "Ecoturismo",
     "location": "Municipio Muñoz",
-    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Los_Llanos_Venezolanos_%288586243117%29.jpg/960px-Los_Llanos_Venezolanos_%288586243117%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]"
+    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Los_Llanos_Venezolanos_%288586243117%29.jpg/960px-Los_Llanos_Venezolanos_%288586243117%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]",
+    "latitude": 7.4281,
+    "longitude": -69.3422
   },
   {
     "state_id": 3,
@@ -77,7 +95,9 @@
     "description": "Icónico puente sobre el río Apure que conecta el estado con Guárico y centro de la vida cultural sanfernandina.",
     "category": "Urbano / Cultural",
     "location": "San Fernando de Apure",
-    "images": "[\"https://upload.wikimedia.org/wikipedia/commons/3/3c/Vista_a%C3%A9rea_de_San_Fernando_de_Apure_%28Apure%29_y_Puerto_Miranda_%28Gu%C3%A1rico%29_y_el_R%C3%ADo_Apure._Venezuela..jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled\"]"
+    "images": "[\"https://upload.wikimedia.org/wikipedia/commons/3/3c/Vista_a%C3%A9rea_de_San_Fernando_de_Apure_%28Apure%29_y_Puerto_Miranda_%28Gu%C3%A1rico%29_y_el_R%C3%ADo_Apure._Venezuela..jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled\"]",
+    "latitude": 7.8986,
+    "longitude": -67.4719
   },
   {
     "state_id": 4,
@@ -85,7 +105,9 @@
     "description": "Encantador pueblo de montaña fundado en 1843 por inmigrantes alemanes, famoso por su arquitectura alpina, fresas con crema y clima frío.",
     "category": "Pueblo Turístico",
     "location": "Municipio Tovar",
-    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Colonia_Tovar_2.JPG/960px-Colonia_Tovar_2.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]"
+    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Colonia_Tovar_2.JPG/960px-Colonia_Tovar_2.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]",
+    "latitude": 10.4061,
+    "longitude": -67.2897
   },
   {
     "state_id": 4,
@@ -93,7 +115,9 @@
     "description": "El parque nacional más antiguo de Venezuela (1937), santuario de selva nublada y observación de aves que desciende hasta el mar Caribe.",
     "category": "Parque Nacional",
     "location": "Cordillera de la Costa",
-    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Parque_Nacional_Henri_Pittier_en_2023.jpg/960px-Parque_Nacional_Henri_Pittier_en_2023.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]"
+    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Parque_Nacional_Henri_Pittier_en_2023.jpg/960px-Parque_Nacional_Henri_Pittier_en_2023.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]",
+    "latitude": 10.3917,
+    "longitude": -67.6194
   },
   {
     "state_id": 4,
@@ -101,7 +125,9 @@
     "description": "Pueblo colonial costero rodeado de cocoteros, playas de aguas turquesas como Playa Grande y ritmo de tambores afrovenezolanos.",
     "category": "Playa / Pueblo Colonial",
     "location": "Municipio Girardot",
-    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Colores_de_Pueblo.JPG/960px-Colores_de_Pueblo.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]"
+    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Colores_de_Pueblo.JPG/960px-Colores_de_Pueblo.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]",
+    "latitude": 10.5067,
+    "longitude": -67.6033
   },
   {
     "state_id": 4,
@@ -109,7 +135,9 @@
     "description": "Hermosas bahías caribeñas y el legendario valle de Chuao, reconocido mundialmente por su cacao criollo de denominación de origen.",
     "category": "Playa / Patrimonio Agrícola",
     "location": "Municipio Ocumare de la Costa de Oro",
-    "images": "[\"https://upload.wikimedia.org/wikipedia/commons/c/c9/Chuao_002.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled\"]"
+    "images": "[\"https://upload.wikimedia.org/wikipedia/commons/c/c9/Chuao_002.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled\"]",
+    "latitude": 10.4917,
+    "longitude": -67.7417
   },
   {
     "state_id": 5,
@@ -117,7 +145,9 @@
     "description": "Uno de los mejores destinos de Venezuela para practicar rafting y kayak en aguas rápidas rodeadas de selva de galería.",
     "category": "Turismo de Aventura",
     "location": "Piedemonte Andino",
-    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Catedral_Nuestra_Se%C3%B1ora_del_Pilar.jpg/960px-Catedral_Nuestra_Se%C3%B1ora_del_Pilar.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]"
+    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Catedral_Nuestra_Se%C3%B1ora_del_Pilar.jpg/960px-Catedral_Nuestra_Se%C3%B1ora_del_Pilar.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]",
+    "latitude": 8.4167,
+    "longitude": -70.6667
   },
   {
     "state_id": 5,
@@ -125,7 +155,9 @@
     "description": "Pintorescos pueblos andinos de clima fresco, cafetales, cascadas y arquitectura tradicional.",
     "category": "Pueblo Histórico / Montaña",
     "location": "Municipio Bolívar",
-    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Venezuela_Barinas_location_map.svg/960px-Venezuela_Barinas_location_map.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]"
+    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Venezuela_Barinas_location_map.svg/960px-Venezuela_Barinas_location_map.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]",
+    "latitude": 8.8267,
+    "longitude": -70.5033
   },
   {
     "state_id": 5,
@@ -133,7 +165,9 @@
     "description": "Pulmón vegetal de la capital con senderos, lagunas y colecciones de flora llanera y andina.",
     "category": "Parque / Naturaleza",
     "location": "Barinas",
-    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/66105935_135650010986753_4207371066932529785_n%281%29.jpg/960px-66105935_135650010986753_4207371066932529785_n%281%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]"
+    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/66105935_135650010986753_4207371066932529785_n%281%29.jpg/960px-66105935_135650010986753_4207371066932529785_n%281%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]",
+    "latitude": 8.6156,
+    "longitude": -70.2464
   },
   {
     "state_id": 6,
@@ -141,7 +175,9 @@
     "description": "La cascada ininterrumpida más alta del mundo (979 metros), que se precipita desde la cima del Auyantepuy.",
     "category": "Patrimonio de la Humanidad",
     "location": "Parque Nacional Canaima",
-    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Salto_Angel_-_Kerepakupai_Ven%C3%A1.JPG/960px-Salto_Angel_-_Kerepakupai_Ven%C3%A1.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]"
+    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Salto_Angel_-_Kerepakupai_Ven%C3%A1.JPG/960px-Salto_Angel_-_Kerepakupai_Ven%C3%A1.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]",
+    "latitude": 5.9701,
+    "longitude": -62.5362
   },
   {
     "state_id": 6,
@@ -149,7 +185,9 @@
     "description": "Altiplanicie de sabanas, ríos de aguas color té, cascadas de jaspe y el legendario tepuy Roraima en la triple frontera con Brasil y Guyana.",
     "category": "Parque Nacional",
     "location": "Municipio Gran Sabana",
-    "images": "[\"https://upload.wikimedia.org/wikipedia/commons/4/41/Monte_Roraima_derivado_2013_000.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled\"]"
+    "images": "[\"https://upload.wikimedia.org/wikipedia/commons/4/41/Monte_Roraima_derivado_2013_000.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled\"]",
+    "latitude": 5.1433,
+    "longitude": -60.7625
   },
   {
     "state_id": 6,
@@ -157,7 +195,9 @@
     "description": "Espectaculares saltos y rápidos del río Caroní rodeados de senderos, puentes y fauna silvestre en medio de la ciudad.",
     "category": "Parque Natural",
     "location": "Ciudad Guayana",
-    "images": null
+    "images": null,
+    "latitude": 8.3106,
+    "longitude": -62.6714
   },
   {
     "state_id": 6,
@@ -165,7 +205,9 @@
     "description": "Cuna del Congreso de Angostura de 1819, con casas coloniales coloridas, el Museo de Arte Moderno Jesús Soto y vistas al majestuoso Orinoco.",
     "category": "Patrimonio Histórico",
     "location": "Ciudad Bolívar",
-    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Ciudad_Bol%C3%ADvar_historical_zone.jpg/960px-Ciudad_Bol%C3%ADvar_historical_zone.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]"
+    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Ciudad_Bol%C3%ADvar_historical_zone.jpg/960px-Ciudad_Bol%C3%ADvar_historical_zone.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]",
+    "latitude": 8.1433,
+    "longitude": -63.5508
   },
   {
     "state_id": 7,
@@ -173,7 +215,9 @@
     "description": "Majestuoso complejo monumental con el Arco del Triunfo que conmemora la batalla decisiva de la independencia venezolana el 24 de junio de 1821.",
     "category": "Monumento Histórico",
     "location": "Municipio Libertador",
-    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Monumento_del_campo_de_Carabobo_2.JPG/960px-Monumento_del_campo_de_Carabobo_2.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]"
+    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Monumento_del_campo_de_Carabobo_2.JPG/960px-Monumento_del_campo_de_Carabobo_2.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]",
+    "latitude": 10.0044,
+    "longitude": -68.1656
   },
   {
     "state_id": 7,
@@ -181,7 +225,9 @@
     "description": "Fortaleza militar colonial del siglo XVIII con vistas panorámicas al Caribe, junto a la encantadora Calle Los Lanceros y el Castillo San Felipe.",
     "category": "Patrimonio Histórico",
     "location": "Puerto Cabello",
-    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Fort%C3%ADn_Solano_Venezuela.jpg/960px-Fort%C3%ADn_Solano_Venezuela.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]"
+    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Fort%C3%ADn_Solano_Venezuela.jpg/960px-Fort%C3%ADn_Solano_Venezuela.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]",
+    "latitude": 10.4614,
+    "longitude": -68.0128
   },
   {
     "state_id": 7,
@@ -189,7 +235,9 @@
     "description": "Isla de arenas blancas y aguas cristalinas famosa por sus arrecifes coralinos y barcos hundidos ideales para el snorkeling.",
     "category": "Playa / Parque Nacional",
     "location": "Frente a Puerto Cabello",
-    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Isla_Larga_colorida.jpg/960px-Isla_Larga_colorida.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]"
+    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Isla_Larga_colorida.jpg/960px-Isla_Larga_colorida.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]",
+    "latitude": 10.4833,
+    "longitude": -67.95
   },
   {
     "state_id": 8,
@@ -197,7 +245,9 @@
     "description": "Área protegida de montañas, ríos cristalinos y bosques nublados ideal para el senderismo y el avistamiento de fauna.",
     "category": "Parque Nacional",
     "location": "Norte de Cojedes",
-    "images": "[\"https://upload.wikimedia.org/wikipedia/commons/b/b8/Tirgua.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled\"]"
+    "images": "[\"https://upload.wikimedia.org/wikipedia/commons/b/b8/Tirgua.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled\"]",
+    "latitude": 9.95,
+    "longitude": -68.6167
   },
   {
     "state_id": 8,
@@ -205,7 +255,9 @@
     "description": "Joyas de la arquitectura colonial del siglo XVIII en el corazón de la capital cojedeña.",
     "category": "Patrimonio Histórico",
     "location": "San Carlos",
-    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Iglesia_San_Juan_Bautista%2C_San_Carlos.jpg/960px-Iglesia_San_Juan_Bautista%2C_San_Carlos.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]"
+    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Iglesia_San_Juan_Bautista%2C_San_Carlos.jpg/960px-Iglesia_San_Juan_Bautista%2C_San_Carlos.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]",
+    "latitude": 9.6611,
+    "longitude": -68.5894
   },
   {
     "state_id": 8,
@@ -213,7 +265,9 @@
     "description": "Reconocida reserva privada de fauna silvestre y observación de aves en los llanos de Cojedes.",
     "category": "Ecoturismo",
     "location": "Municipio Girardot",
-    "images": "[\"https://upload.wikimedia.org/wikipedia/commons/f/f1/Hato_Pi%C3%B1ero_2002_001.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled\"]"
+    "images": "[\"https://upload.wikimedia.org/wikipedia/commons/f/f1/Hato_Pi%C3%B1ero_2002_001.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled\"]",
+    "latitude": 9.0167,
+    "longitude": -68.0833
   },
   {
     "state_id": 9,
@@ -221,7 +275,9 @@
     "description": "Ecosistema único de caños, selvas inundables, delfines de río, monos araguatos y comunidades warao sobre palafitos.",
     "category": "Parque Nacional",
     "location": "Delta del Orinoco",
-    "images": "[\"https://upload.wikimedia.org/wikipedia/commons/9/90/Canomacareo.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled\"]"
+    "images": "[\"https://upload.wikimedia.org/wikipedia/commons/9/90/Canomacareo.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled\"]",
+    "latitude": 9.6667,
+    "longitude": -61.5
   },
   {
     "state_id": 9,
@@ -229,7 +285,9 @@
     "description": "Imponente templo de estilo neoclásico y principal símbolo arquitectónico de la capital deltana.",
     "category": "Patrimonio Arquitectónico",
     "location": "Tucupita",
-    "images": "[\"https://upload.wikimedia.org/wikipedia/commons/4/41/Catedral_Divina_Pastora.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled\"]"
+    "images": "[\"https://upload.wikimedia.org/wikipedia/commons/4/41/Catedral_Divina_Pastora.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled\"]",
+    "latitude": 9.0622,
+    "longitude": -62.05
   },
   {
     "state_id": 9,
@@ -237,7 +295,9 @@
     "description": "Bulevar ribereño ideal para contemplar atardeceres sobre el caño y embarcar hacia excursiones por el delta.",
     "category": "Natural / Urbano",
     "location": "Tucupita",
-    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Map_of_Lower_Orinoco_pub._1897.jpg/960px-Map_of_Lower_Orinoco_pub._1897.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]"
+    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Map_of_Lower_Orinoco_pub._1897.jpg/960px-Map_of_Lower_Orinoco_pub._1897.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]",
+    "latitude": 9.0644,
+    "longitude": -62.0528
   },
   {
     "state_id": 10,
@@ -245,7 +305,9 @@
     "description": "Impresionantes dunas de arena dorada moldeadas constantemente por los vientos alisios, únicas en el Caribe venezolano.",
     "category": "Parque Nacional",
     "location": "Coro / Istmo de Paraguaná",
-    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Los_medanos_de_coro_PN.jpg/960px-Los_medanos_de_coro_PN.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]"
+    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Los_medanos_de_coro_PN.jpg/960px-Los_medanos_de_coro_PN.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]",
+    "latitude": 11.4522,
+    "longitude": -69.6711
   },
   {
     "state_id": 10,
@@ -253,7 +315,9 @@
     "description": "Archipiélago de cayos de arena blanca y aguas turquesas como Cayo Sombrero, Cayo Sal y Cayo Muerto.",
     "category": "Parque Nacional / Playas",
     "location": "Tucacas y Chichiriviche",
-    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Cocotero_en_Cayo_Sombrero.jpg/960px-Cocotero_en_Cayo_Sombrero.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]"
+    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Cocotero_en_Cayo_Sombrero.jpg/960px-Cocotero_en_Cayo_Sombrero.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]",
+    "latitude": 10.8583,
+    "longitude": -68.2583
   },
   {
     "state_id": 10,
@@ -261,7 +325,9 @@
     "description": "Una de las ciudades más antiguas de Venezuela (1527), famosa por su arquitectura de barro colonial y colores vibrantes.",
     "category": "Patrimonio de la Humanidad",
     "location": "Coro",
-    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Monumento_a_la_Federaci%C3%B3n_Venezolana_I.jpg/960px-Monumento_a_la_Federaci%C3%B3n_Venezolana_I.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]"
+    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Monumento_a_la_Federaci%C3%B3n_Venezolana_I.jpg/960px-Monumento_a_la_Federaci%C3%B3n_Venezolana_I.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]",
+    "latitude": 11.4045,
+    "longitude": -69.6734
   },
   {
     "state_id": 10,
@@ -269,7 +335,9 @@
     "description": "Punto más septentrional de la Venezuela continental y playas de clase mundial para kitesurf y windsurf en Adícora.",
     "category": "Costero / Deportes",
     "location": "Península de Paraguaná",
-    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Vista_desde_el_Cabo_San_Roman..jpg/960px-Vista_desde_el_Cabo_San_Roman..jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]"
+    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Vista_desde_el_Cabo_San_Roman..jpg/960px-Vista_desde_el_Cabo_San_Roman..jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]",
+    "latitude": 12.195,
+    "longitude": -70.0033
   },
   {
     "state_id": 11,
@@ -277,7 +345,9 @@
     "description": "Formaciones de roca caliza arrecifal que se alzan abruptamente sobre la capital, icono del estado Guárico.",
     "category": "Monumento Natural",
     "location": "San Juan de los Morros",
-    "images": null
+    "images": null,
+    "latitude": 9.9306,
+    "longitude": -67.3919
   },
   {
     "state_id": 11,
@@ -285,7 +355,9 @@
     "description": "Extensa reserva de sabanas, morichales, ríos cristalinos y fauna llanera ideal para el ecoturismo.",
     "category": "Parque Nacional",
     "location": "Sur de Guárico",
-    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Pozos-guariquito.png/960px-Pozos-guariquito.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]"
+    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Pozos-guariquito.png/960px-Pozos-guariquito.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]",
+    "latitude": 8.25,
+    "longitude": -66.5833
   },
   {
     "state_id": 11,
@@ -293,7 +365,9 @@
     "description": "Fuentes de aguas sulfurosas con propiedades terapéuticas conocidas desde el siglo XIX.",
     "category": "Balneario Termal",
     "location": "San Juan de los Morros",
-    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/TOROS_COLEADOS.jpg/960px-TOROS_COLEADOS.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]"
+    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/TOROS_COLEADOS.jpg/960px-TOROS_COLEADOS.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]",
+    "latitude": 9.9144,
+    "longitude": -67.3658
   },
   {
     "state_id": 12,
@@ -301,7 +375,9 @@
     "description": "El monumento mariano más alto del mundo (62 metros) y el icónico Obelisco, símbolos modernos de la capital larense.",
     "category": "Monumento",
     "location": "Barquisimeto",
-    "images": null
+    "images": null,
+    "latitude": 10.0681,
+    "longitude": -69.3622
   },
   {
     "state_id": 12,
@@ -309,7 +385,9 @@
     "description": "Bosques nublados, la fumarola volcánica de Sanare y pueblos cafeteros de clima fresco.",
     "category": "Parque Nacional",
     "location": "Municipio Andrés Eloy Blanco",
-    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Parque_nacional_yacam%C3%B9_Lara.jpg/960px-Parque_nacional_yacam%C3%B9_Lara.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]"
+    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Parque_nacional_yacam%C3%B9_Lara.jpg/960px-Parque_nacional_yacam%C3%B9_Lara.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]",
+    "latitude": 9.7083,
+    "longitude": -69.5833
   },
   {
     "state_id": 12,
@@ -317,7 +395,9 @@
     "description": "Cuna de maestros tejedores de hamacas y cerámica tradicional, junto a museos arqueológicos indígenas.",
     "category": "Cultural / Artesanal",
     "location": "Municipio Jiménez",
-    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/F%C3%A4rber.jpg/960px-F%C3%A4rber.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]"
+    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/F%C3%A4rber.jpg/960px-F%C3%A4rber.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]",
+    "latitude": 9.9833,
+    "longitude": -69.55
   },
   {
     "state_id": 12,
@@ -325,7 +405,9 @@
     "description": "Uno de los conjuntos coloniales mejor conservados de Venezuela, con calles empedradas y casonas centenarias.",
     "category": "Patrimonio Histórico",
     "location": "Municipio Torres",
-    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Iglesia_matriz_de_Carora.jpg/960px-Iglesia_matriz_de_Carora.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]"
+    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Iglesia_matriz_de_Carora.jpg/960px-Iglesia_matriz_de_Carora.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]",
+    "latitude": 10.1756,
+    "longitude": -70.0811
   },
   {
     "state_id": 13,
@@ -333,7 +415,9 @@
     "description": "El teleférico más alto (4.765 m s. n. m.) y largo (12,5 km) del mundo, que asciende desde la ciudad hasta las nieves de la Sierra Nevada.",
     "category": "Turístico / Montaña",
     "location": "Mérida - Pico Espejo",
-    "images": "[\"https://upload.wikimedia.org/wikipedia/commons/8/8d/Sistema_Teleferico_Mukumbar%C3%AD.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled\"]"
+    "images": "[\"https://upload.wikimedia.org/wikipedia/commons/8/8d/Sistema_Teleferico_Mukumbar%C3%AD.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled\"]",
+    "latitude": 8.5897,
+    "longitude": -71.1394
   },
   {
     "state_id": 13,
@@ -341,7 +425,9 @@
     "description": "Paisajes de páramo andino, lagunas de origen glaciar, senderos hacia la Laguna Negra y vistas al Pico Bolívar.",
     "category": "Parque Nacional",
     "location": "Páramo de Mucubají",
-    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Laguna_de_Mucubaj%C3%AD%2C_Merida%2C_Venezuela.jpg/960px-Laguna_de_Mucubaj%C3%AD%2C_Merida%2C_Venezuela.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]"
+    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Laguna_de_Mucubaj%C3%AD%2C_Merida%2C_Venezuela.jpg/960px-Laguna_de_Mucubaj%C3%AD%2C_Merida%2C_Venezuela.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]",
+    "latitude": 8.7986,
+    "longitude": -70.8264
   },
   {
     "state_id": 13,
@@ -349,7 +435,9 @@
     "description": "Encantadores pueblos de arquitectura andina, capillas de piedra (como la de Juan Félix Sánchez) y criaderos de perros mucuchíes.",
     "category": "Pueblos Turísticos",
     "location": "Eje del Páramo",
-    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Poblacion_de_Mucuchies_Estado_Merida.jpg/960px-Poblacion_de_Mucuchies_Estado_Merida.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]"
+    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Poblacion_de_Mucuchies_Estado_Merida.jpg/960px-Poblacion_de_Mucuchies_Estado_Merida.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]",
+    "latitude": 8.7497,
+    "longitude": -70.9167
   },
   {
     "state_id": 14,
@@ -357,7 +445,9 @@
     "description": "Encantador pueblo de casas coloniales coloridas, restaurantes gastronómicos, galerías de arte y ambiente bohemio.",
     "category": "Pueblo Turístico",
     "location": "Municipio El Hatillo",
-    "images": "[\"https://upload.wikimedia.org/wikipedia/commons/f/f2/Colage_El_Hatillo_municipality_2013_002.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled\"]"
+    "images": "[\"https://upload.wikimedia.org/wikipedia/commons/f/f2/Colage_El_Hatillo_municipality_2013_002.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled\"]",
+    "latitude": 10.4244,
+    "longitude": -66.8264
   },
   {
     "state_id": 14,
@@ -365,7 +455,9 @@
     "description": "Laguna costera de manglares, flamencos, corocoras y extensas playas vírgenes.",
     "category": "Parque Nacional",
     "location": "Barlovento",
-    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Tacarigua_Lagoon_National_Park_-_Parque_Nacional_Laguna_de_Tacarigua_%2810476667454%29.jpg/960px-Tacarigua_Lagoon_National_Park_-_Parque_Nacional_Laguna_de_Tacarigua_%2810476667454%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]"
+    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Tacarigua_Lagoon_National_Park_-_Parque_Nacional_Laguna_de_Tacarigua_%2810476667454%29.jpg/960px-Tacarigua_Lagoon_National_Park_-_Parque_Nacional_Laguna_de_Tacarigua_%2810476667454%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]",
+    "latitude": 10.2667,
+    "longitude": -65.8167
   },
   {
     "state_id": 14,
@@ -373,7 +465,9 @@
     "description": "Emblemático parque diseñado por Roberto Burle Marx con jardines, lagos, planetario y áreas deportivas.",
     "category": "Parque Urbano",
     "location": "Municipio Sucre",
-    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Panoramic_view_of_Miranda_Park%2C_Caracas.JPG/960px-Panoramic_view_of_Miranda_Park%2C_Caracas.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]"
+    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Panoramic_view_of_Miranda_Park%2C_Caracas.JPG/960px-Panoramic_view_of_Miranda_Park%2C_Caracas.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]",
+    "latitude": 10.4936,
+    "longitude": -66.8419
   },
   {
     "state_id": 15,
@@ -381,7 +475,9 @@
     "description": "Majestuosa caverna de piedra caliza con estalactitas y estalagmitas habitada por miles de guácharos, aves nocturnas únicas.",
     "category": "Parque Nacional / Caverna",
     "location": "Caripe",
-    "images": null
+    "images": null,
+    "latitude": 10.1731,
+    "longitude": -63.5536
   },
   {
     "state_id": 15,
@@ -389,7 +485,9 @@
     "description": "Hermosa caída de agua rodeada de vegetación húmeda y cafetales en las montañas de Caripe.",
     "category": "Cascada / Naturaleza",
     "location": "Caripe",
-    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/CaripeMonagas.jpg/960px-CaripeMonagas.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]"
+    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/CaripeMonagas.jpg/960px-CaripeMonagas.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]",
+    "latitude": 10.1694,
+    "longitude": -63.5417
   },
   {
     "state_id": 15,
@@ -397,7 +495,9 @@
     "description": "Una de las catedrales más grandes y modernas de Venezuela, de estilo neogótico con impresionantes vitrales.",
     "category": "Patrimonio Arquitectónico",
     "location": "Maturín",
-    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Catedral_Nuestra_Se%C3%B1ora_del_Carmen%2C_Matur%C3%ADn%2C_Venezuela_%283%29.jpg/960px-Catedral_Nuestra_Se%C3%B1ora_del_Carmen%2C_Matur%C3%ADn%2C_Venezuela_%283%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]"
+    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Catedral_Nuestra_Se%C3%B1ora_del_Carmen%2C_Matur%C3%ADn%2C_Venezuela_%283%29.jpg/960px-Catedral_Nuestra_Se%C3%B1ora_del_Carmen%2C_Matur%C3%ADn%2C_Venezuela_%283%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]",
+    "latitude": 9.7469,
+    "longitude": -63.1764
   },
   {
     "state_id": 16,
@@ -405,7 +505,9 @@
     "description": "Extensas playas bordeadas de palmeras, ideales para disfrutar del sol caribeño, el surf y la gastronomía costera.",
     "category": "Playa",
     "location": "Isla de Margarita",
-    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Playa_El_Agua.JPG/960px-Playa_El_Agua.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]"
+    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Playa_El_Agua.JPG/960px-Playa_El_Agua.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]",
+    "latitude": 11.1475,
+    "longitude": -63.8639
   },
   {
     "state_id": 16,
@@ -413,7 +515,9 @@
     "description": "Canales de manglares navegables en peñero que desembocan en una playa de 22 kilómetros cubierta de conchitas.",
     "category": "Parque Nacional",
     "location": "Istmo de Margarita",
-    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Laguna_de_la_Restinga.jpg/960px-Laguna_de_la_Restinga.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]"
+    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Laguna_de_la_Restinga.jpg/960px-Laguna_de_la_Restinga.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]",
+    "latitude": 11.0167,
+    "longitude": -64.15
   },
   {
     "state_id": 16,
@@ -421,7 +525,9 @@
     "description": "Fortaleza colonial del siglo XVII frente a la bahía de Pampatar, testigo de la historia pirata e independentista.",
     "category": "Patrimonio Histórico",
     "location": "Pampatar",
-    "images": null
+    "images": null,
+    "latitude": 10.9969,
+    "longitude": -63.7964
   },
   {
     "state_id": 16,
@@ -429,7 +535,9 @@
     "description": "Aguas cristalinas y vientos constantes reconocidos entre los mejores destinos del mundo para kitesurf y windsurf.",
     "category": "Playa / Deportes",
     "location": "Islas de Coche y Margarita",
-    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Atardecer_en_la_Isla_de_Coche.jpg/960px-Atardecer_en_la_Isla_de_Coche.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]"
+    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Atardecer_en_la_Isla_de_Coche.jpg/960px-Atardecer_en_la_Isla_de_Coche.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]",
+    "latitude": 10.7833,
+    "longitude": -63.9333
   },
   {
     "state_id": 17,
@@ -437,7 +545,9 @@
     "description": "Imponente basílica moderna construida en el lugar de la aparición de la Patrona de Venezuela en 1652.",
     "category": "Turismo Religioso",
     "location": "Guanare",
-    "images": null
+    "images": null,
+    "latitude": 9.0647,
+    "longitude": -69.8111
   },
   {
     "state_id": 17,
@@ -445,7 +555,9 @@
     "description": "Montañas frescas, ríos cristalinos y cafetales de altura en la frontera con Lara y Trujillo.",
     "category": "Parque Nacional",
     "location": "Zona alta andina de Portuguesa",
-    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Venezuela_relief_location_map_%28%2Bclaimed%29.svg/960px-Venezuela_relief_location_map_%28%2Bclaimed%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]"
+    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Venezuela_relief_location_map_%28%2Bclaimed%29.svg/960px-Venezuela_relief_location_map_%28%2Bclaimed%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]",
+    "latitude": 9.5833,
+    "longitude": -70.0833
   },
   {
     "state_id": 17,
@@ -453,7 +565,9 @@
     "description": "Espacios emblemáticos de encuentro familiar y patrimonio histórico en las principales ciudades del estado.",
     "category": "Urbano / Cultural",
     "location": "Acarigua y Guanare",
-    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Santuario_a_la_Virgen_de_Coromoto_-_Guanare%2C_Edo_Portuguesa.jpg/960px-Santuario_a_la_Virgen_de_Coromoto_-_Guanare%2C_Edo_Portuguesa.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]"
+    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Santuario_a_la_Virgen_de_Coromoto_-_Guanare%2C_Edo_Portuguesa.jpg/960px-Santuario_a_la_Virgen_de_Coromoto_-_Guanare%2C_Edo_Portuguesa.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]",
+    "latitude": 9.5597,
+    "longitude": -69.2019
   },
   {
     "state_id": 18,
@@ -461,7 +575,9 @@
     "description": "Considerada una de las playas más hermosas de Venezuela, rodeada de un bosque de cocoteros y aguas verde esmeralda.",
     "category": "Playa / Ecoturismo",
     "location": "Municipio Arismendi",
-    "images": null
+    "images": null,
+    "latitude": 10.7136,
+    "longitude": -63.0128
   },
   {
     "state_id": 18,
@@ -469,7 +585,9 @@
     "description": "Fortaleza colonial del siglo XVII en forma de estrella que domina la ciudad de Cumaná y el Golfo de Cariaco.",
     "category": "Patrimonio Histórico",
     "location": "Cumaná",
-    "images": "[\"https://upload.wikimedia.org/wikipedia/commons/9/9d/Castillo_de_San_Antonio_1998_007.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled\"]"
+    "images": "[\"https://upload.wikimedia.org/wikipedia/commons/9/9d/Castillo_de_San_Antonio_1998_007.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled\"]",
+    "latitude": 10.4614,
+    "longitude": -64.1706
   },
   {
     "state_id": 18,
@@ -477,7 +595,9 @@
     "description": "Paisaje surrealista de lagunas salinas rosadas, ruinas de una fortaleza española del siglo XVII y playas solitarias.",
     "category": "Natural / Histórico",
     "location": "Península de Araya",
-    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/En_la_peninsula_de_Araya.jpg/960px-En_la_peninsula_de_Araya.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]"
+    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/En_la_peninsula_de_Araya.jpg/960px-En_la_peninsula_de_Araya.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]",
+    "latitude": 10.5772,
+    "longitude": -64.2581
   },
   {
     "state_id": 19,
@@ -485,7 +605,9 @@
     "description": "Pintoresco pueblo andino de calles empedradas, fachadas coloridas, artesanía y dulces tradicionales.",
     "category": "Pueblo Turístico",
     "location": "Municipio Capacho Nuevo",
-    "images": null
+    "images": null,
+    "latitude": 7.8125,
+    "longitude": -72.2833
   },
   {
     "state_id": 19,
@@ -493,7 +615,9 @@
     "description": "Bosque nublado andino con una imponente cascada y miradores hacia el valle de San Cristóbal.",
     "category": "Parque Nacional",
     "location": "Cerca de San Cristóbal",
-    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Cascada_Chorro_El_Indio..JPG/960px-Cascada_Chorro_El_Indio..JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]"
+    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Cascada_Chorro_El_Indio..JPG/960px-Cascada_Chorro_El_Indio..JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]",
+    "latitude": 7.7333,
+    "longitude": -72.1667
   },
   {
     "state_id": 19,
@@ -501,7 +625,9 @@
     "description": "Pueblos de arquitectura colonial impecable y santuario del Santo Cristo de La Grita.",
     "category": "Patrimonio Cultural",
     "location": "Municipios Ayacucho y Jáuregui",
-    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Vista_de_parte_alta_de_la_Grita_desde_el_Hotel_Monta%C3%B1a.JPG/960px-Vista_de_parte_alta_de_la_Grita_desde_el_Hotel_Monta%C3%B1a.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]"
+    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Vista_de_parte_alta_de_la_Grita_desde_el_Hotel_Monta%C3%B1a.JPG/960px-Vista_de_parte_alta_de_la_Grita_desde_el_Hotel_Monta%C3%B1a.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]",
+    "latitude": 8.0333,
+    "longitude": -72.2833
   },
   {
     "state_id": 20,
@@ -509,7 +635,9 @@
     "description": "Imponente escultura de 46,7 metros con cinco miradores internos desde donde se divisa el Lago de Maracaibo y la Sierra Nevada.",
     "category": "Monumento / Mirador",
     "location": "Peña de la Virgen, Trujillo",
-    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Monumento_Virgen_de_La_Paz_I.jpg/960px-Monumento_Virgen_de_La_Paz_I.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]"
+    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Monumento_Virgen_de_La_Paz_I.jpg/960px-Monumento_Virgen_de_La_Paz_I.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]",
+    "latitude": 9.3492,
+    "longitude": -70.445
   },
   {
     "state_id": 20,
@@ -517,7 +645,9 @@
     "description": "Lugar de nacimiento del 'Médico de los Pobres', con iglesia, museo y plaza de peregrinación nacional.",
     "category": "Turismo Religioso",
     "location": "Municipio Rafael Rangel",
-    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Venezuela_adm_location_map_%28%2Bclaimed%29.svg/960px-Venezuela_adm_location_map_%28%2Bclaimed%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]"
+    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Venezuela_adm_location_map_%28%2Bclaimed%29.svg/960px-Venezuela_adm_location_map_%28%2Bclaimed%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]",
+    "latitude": 9.3547,
+    "longitude": -70.6956
   },
   {
     "state_id": 20,
@@ -525,7 +655,9 @@
     "description": "Valle andino de clima primaveral, ríos cristalinos, pueblos históricos como Niquitao y el pico más alto del estado (4.006 m).",
     "category": "Pueblo / Montaña",
     "location": "Municipio Boconó",
-    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Venezuela_adm_location_map_%28%2Bclaimed%29.svg/960px-Venezuela_adm_location_map_%28%2Bclaimed%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]"
+    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Venezuela_adm_location_map_%28%2Bclaimed%29.svg/960px-Venezuela_adm_location_map_%28%2Bclaimed%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]",
+    "latitude": 9.1167,
+    "longitude": -70.4833
   },
   {
     "state_id": 21,
@@ -533,7 +665,9 @@
     "description": "Calles coloniales empedradas, la Casa Guipuzcoana, fortalezas históricas y un moderno malecón frente al Caribe.",
     "category": "Patrimonio Histórico / Urbano",
     "location": "La Guaira",
-    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Venezuela_-_Naiguat%C3%A1_-_Vista_al_muelle_tras_el_atardecer.jpg/960px-Venezuela_-_Naiguat%C3%A1_-_Vista_al_muelle_tras_el_atardecer.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]"
+    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Venezuela_-_Naiguat%C3%A1_-_Vista_al_muelle_tras_el_atardecer.jpg/960px-Venezuela_-_Naiguat%C3%A1_-_Vista_al_muelle_tras_el_atardecer.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]",
+    "latitude": 10.6019,
+    "longitude": -66.9331
   },
   {
     "state_id": 21,
@@ -541,7 +675,9 @@
     "description": "Pueblo de clima frío en la ladera norte de El Ávila famoso por sus cultivos de flores, fresas con crema y restaurantes con vista al mar.",
     "category": "Pueblo de Montaña",
     "location": "Parque Nacional Waraira Repano",
-    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Poblado_de_Galip%C3%A1n.jpg/960px-Poblado_de_Galip%C3%A1n.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]"
+    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Poblado_de_Galip%C3%A1n.jpg/960px-Poblado_de_Galip%C3%A1n.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]",
+    "latitude": 10.5667,
+    "longitude": -66.8931
   },
   {
     "state_id": 21,
@@ -549,7 +685,9 @@
     "description": "Playas de aguas limpias, olas para surfear y ríos que desembocan en el mar, rodeadas de selva costera.",
     "category": "Playa",
     "location": "Costa este de La Guaira",
-    "images": "[\"https://upload.wikimedia.org/wikipedia/commons/e/e3/Los_Caracas._Estado_Vargas.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled\"]"
+    "images": "[\"https://upload.wikimedia.org/wikipedia/commons/e/e3/Los_Caracas._Estado_Vargas.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled\"]",
+    "latitude": 10.6247,
+    "longitude": -66.5719
   },
   {
     "state_id": 22,
@@ -557,7 +695,9 @@
     "description": "Bosques nublados y ríos de aguas cristalinas como el área recreativa Leonor Bernabó, hogar del oso frontino y aves tropicales.",
     "category": "Parque Nacional",
     "location": "Cerca de San Felipe",
-    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/R%C3%ADo_Yurub%C3%AD.jpg/960px-R%C3%ADo_Yurub%C3%AD.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]"
+    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/R%C3%ADo_Yurub%C3%AD.jpg/960px-R%C3%ADo_Yurub%C3%AD.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]",
+    "latitude": 10.45,
+    "longitude": -68.6833
   },
   {
     "state_id": 22,
@@ -565,7 +705,9 @@
     "description": "Jardín botánico de clase mundial con miles de especies de heliconias, orquídeas, palmas y fauna silvestre.",
     "category": "Jardín Botánico",
     "location": "San Felipe",
-    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Gobernaci%C3%B3n_del_Estado_Yaracuy.JPG/960px-Gobernaci%C3%B3n_del_Estado_Yaracuy.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]"
+    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Gobernaci%C3%B3n_del_Estado_Yaracuy.JPG/960px-Gobernaci%C3%B3n_del_Estado_Yaracuy.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]",
+    "latitude": 10.3519,
+    "longitude": -68.7031
   },
   {
     "state_id": 22,
@@ -573,7 +715,9 @@
     "description": "Montaña sagrada de bosques húmedos y ríos, centro del culto sincrético más famoso de Venezuela.",
     "category": "Monumento Natural / Cultural",
     "location": "Chivacoa",
-    "images": null
+    "images": null,
+    "latitude": 10.1167,
+    "longitude": -68.9
   },
   {
     "state_id": 23,
@@ -581,7 +725,9 @@
     "description": "Récord Guinness mundial por la mayor concentración de relámpagos del planeta, visibles durante más de 200 noches al año.",
     "category": "Fenómeno Natural",
     "location": "Sur del Lago de Maracaibo",
-    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Catatumbo_Lightning_-_Rayo_del_Catatumbo_%2825217861751%29.jpg/960px-Catatumbo_Lightning_-_Rayo_del_Catatumbo_%2825217861751%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]"
+    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Catatumbo_Lightning_-_Rayo_del_Catatumbo_%2825217861751%29.jpg/960px-Catatumbo_Lightning_-_Rayo_del_Catatumbo_%2825217861751%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]",
+    "latitude": 9.35,
+    "longitude": -71.75
   },
   {
     "state_id": 23,
@@ -589,7 +735,9 @@
     "description": "Icónico puente atirantado de 8,6 kilómetros que une Maracaibo con la Costa Oriental del Lago.",
     "category": "Arquitectura / Ingeniería",
     "location": "Lago de Maracaibo",
-    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/General_Rafael_Urdaneta_Bridge_view_from_the_lake_to_Cabimas_side.jpg/960px-General_Rafael_Urdaneta_Bridge_view_from_the_lake_to_Cabimas_side.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]"
+    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/General_Rafael_Urdaneta_Bridge_view_from_the_lake_to_Cabimas_side.jpg/960px-General_Rafael_Urdaneta_Bridge_view_from_the_lake_to_Cabimas_side.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]",
+    "latitude": 10.5744,
+    "longitude": -71.5764
   },
   {
     "state_id": 23,
@@ -597,7 +745,9 @@
     "description": "Templo sagrado de 'La Chinita' y la colorida Calle Carabobo con arquitectura tradicional marabina.",
     "category": "Patrimonio Cultural",
     "location": "Maracaibo",
-    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Basilica_de_Nuestra_Se%C3%B1ora_de_Chiquinquira.jpg/960px-Basilica_de_Nuestra_Se%C3%B1ora_de_Chiquinquira.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]"
+    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Basilica_de_Nuestra_Se%C3%B1ora_de_Chiquinquira.jpg/960px-Basilica_de_Nuestra_Se%C3%B1ora_de_Chiquinquira.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]",
+    "latitude": 10.6425,
+    "longitude": -71.6167
   },
   {
     "state_id": 23,
@@ -605,7 +755,9 @@
     "description": "Poblado de palafitos del pueblo indígena añú que inspiró el nombre de Venezuela ('Pequeña Venecia').",
     "category": "Natural / Cultural",
     "location": "Municipio Guajira",
-    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Laguna_de_Sinamaica_Estado_Zulia_Venezuela_%28Guajira_venezolana%29.JPG/960px-Laguna_de_Sinamaica_Estado_Zulia_Venezuela_%28Guajira_venezolana%29.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]"
+    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Laguna_de_Sinamaica_Estado_Zulia_Venezuela_%28Guajira_venezolana%29.JPG/960px-Laguna_de_Sinamaica_Estado_Zulia_Venezuela_%28Guajira_venezolana%29.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]",
+    "latitude": 11.0833,
+    "longitude": -71.85
   },
   {
     "state_id": 24,
@@ -613,7 +765,9 @@
     "description": "Majestuosa montaña que separa Caracas del mar Caribe, con senderos de montaña y el teleférico Warairarepano hasta el Hotel Humboldt.",
     "category": "Parque Nacional",
     "location": "Norte de Caracas",
-    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Altamira%2C_La_Castellana_en_Caracas%2C_Venezuela.jpg/960px-Altamira%2C_La_Castellana_en_Caracas%2C_Venezuela.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]"
+    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Altamira%2C_La_Castellana_en_Caracas%2C_Venezuela.jpg/960px-Altamira%2C_La_Castellana_en_Caracas%2C_Venezuela.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]",
+    "latitude": 10.5419,
+    "longitude": -66.8519
   },
   {
     "state_id": 24,
@@ -621,7 +775,9 @@
     "description": "Obra maestra de la arquitectura moderna diseñada por Carlos Raúl Villanueva, famosa por el Aula Magna y las Nubes de Calder.",
     "category": "Patrimonio de la Humanidad",
     "location": "Parroquia San Pedro",
-    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Biblioteca_de_la_Universidad_Central_de_Venezuela.jpg/960px-Biblioteca_de_la_Universidad_Central_de_Venezuela.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]"
+    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Biblioteca_de_la_Universidad_Central_de_Venezuela.jpg/960px-Biblioteca_de_la_Universidad_Central_de_Venezuela.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]",
+    "latitude": 10.4903,
+    "longitude": -66.8906
   },
   {
     "state_id": 24,
@@ -629,6 +785,8 @@
     "description": "Eje histórico de la independencia venezolana donde reposan los restos de Simón Bolívar y próceres nacionales.",
     "category": "Patrimonio Histórico",
     "location": "Centro Histórico de Caracas",
-    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Pante%C3%B3n_Nacional_de_Caracas_.jpg/960px-Pante%C3%B3n_Nacional_de_Caracas_.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]"
+    "images": "[\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Pante%C3%B3n_Nacional_de_Caracas_.jpg/960px-Pante%C3%B3n_Nacional_de_Caracas_.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail\"]",
+    "latitude": 10.5061,
+    "longitude": -66.9146
   }
 ]
