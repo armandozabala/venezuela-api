@@ -760,12 +760,15 @@
       min-height: 180px;
     }
     .pg-output pre {
-      max-height: 420px;
-      overflow: auto;
+      max-height: 520px;
+      overflow-y: auto;
+      overflow-x: auto;
       padding: 14px;
       background: #ffffff;
       border: 1px solid var(--border);
       border-radius: 10px;
+      white-space: pre-wrap;
+      word-break: break-word;
     }
     .pg-output .placeholder-msg {
       color: #64748b;
@@ -839,12 +842,11 @@
     .demo-app {
       display: grid;
       grid-template-columns: 340px 1fr;
-      min-height: 620px;
-      max-height: 760px;
+      height: 760px;
     }
     .device-frame.mobile .demo-app {
       grid-template-columns: 1fr;
-      max-height: 760px;
+      height: auto;
     }
     .demo-list-pane {
       padding: 16px;
@@ -852,6 +854,8 @@
       display: flex;
       flex-direction: column;
       gap: 12px;
+      min-height: 0;
+      height: 100%;
       overflow: hidden;
     }
     .device-frame.mobile .demo-list-pane {
@@ -929,6 +933,8 @@
 
     .demo-detail-pane {
       padding: 22px 24px;
+      min-height: 0;
+      height: 100%;
       overflow-y: auto;
       background: #f8fafc;
     }
