@@ -212,3 +212,8 @@ model SiteStat {
   id    String @id
   count Int    @default(0)
 }
+
+model SiteVisit {
+  ip_hash    String   @id
+  created_at DateTime @default(now())
+}

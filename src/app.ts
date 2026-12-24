@@ -3,6 +3,7 @@ import cors from '@fastify/cors';
 import { PrismaClient } from '@prisma/client';
 import fs from 'fs';
 import path from 'path';
+import crypto from 'crypto';
 
 const app = Fastify({
   logger: true
@@ -227,14 +228,22 @@ app.get('/api/holidays', async (request) => {
   });
 });
 
-// Contador de visitas del sitio
-app.get('/api/visits', async () => {
-  const stat = await prisma.siteStat.upsert({
-    where: { id: 'home' },
-    update: { count: { increment: 1 } },
-    create: { id: 'home', count: 1 }
+// Contador de visitas únicas por IP (con hash SHA-256)
+app.get('/api/visits', async (request) => {
+  const forwarded = request.headers['x-forwarded-for'];
+  const rawIp = Array.isArray(forwarded)
+    ? forwarded[0]
+    : (typeof forwarded === 'string' ? forwarded.split(',')[0].trim() : request.ip);
+  const ipHash = crypto.createHash('sha256').update(rawIp || 'unknown').digest('hex');
+
+  await prisma.siteVisit.upsert({
+    where: { ip_hash: ipHash },
+    update: {},
+    create: { ip_hash: ipHash }
   });
-  return { visits: stat.count };
+
+  const visits = await prisma.siteVisit.count();
+  return { visits };
 });
 
 export default app;
